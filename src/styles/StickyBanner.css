@@ -1,0 +1,179 @@
+/* =========================
+   Sticky Banner — GO TRANSFERS
+   ========================= */
+
+:root{
+  --navH: 64px; /* se actualiza por JS leyendo .navbar */
+
+  /* Paleta corporativa */
+  --turq: #00becc;
+  --sky:  #008fc5;
+  --pink: #a62595;
+  --soft: #9e38a5;
+
+  --shadow-1: 0 6px 18px rgba(0,0,0,.14);
+  --pad-y: 14px;
+  --fs: 1.2rem;
+  --topline: 0px; /* cambia a 4px si quieres línea superior */
+}
+
+/* Animaciones */
+@keyframes gradientMove{
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+@keyframes trackScroll{
+  from { transform: translate3d(0,0,0); }
+  to   { transform: translate3d(-50%,0,0); }
+}
+@keyframes fadeA{
+  0%,20%   { opacity: 0; }
+  40%,60%  { opacity: .95; }
+  80%,100% { opacity: 0; }
+}
+
+/* -------- Banner base -------- */
+.sticky-banner{
+  position: relative;
+  isolation: isolate;   /* fondos detrás del texto */
+  overflow: hidden;
+  width: 100%;
+
+  color:#fff;
+  font-weight: 800;
+  font-size: var(--fs);
+  line-height: 1.2;
+  white-space: nowrap;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+
+  z-index: 4000; /* por debajo de nav, encima de contenido */
+}
+
+.sticky-banner > *{ position: relative; z-index: 2; }
+
+/* Fondo base (morado↔turquesa) */
+.sticky-banner::before{
+  content:"";
+  position:absolute; inset:0;
+  z-index:0;
+  pointer-events:none;
+  background: linear-gradient(270deg, var(--turq), var(--sky), var(--pink), var(--soft));
+  background-size:300% 300%;
+  animation: gradientMove 9s ease-in-out infinite alternate;
+}
+
+/* Capa azul que entra/sale */
+.sticky-banner::after{
+  content:"";
+  position:absolute; inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:linear-gradient(90deg,#0ea5c0,#05b5cf,#12a1d4);
+  background-size:220% 220%;
+  opacity:0;
+  animation: gradientMove 10s ease-in-out infinite alternate, fadeA 14s ease-in-out infinite;
+}
+
+/* Estado inline */
+.sticky-banner.is-inline{ padding: 10px 0; }
+
+/* Estado fijo (debajo de nav, con notch-safe) */
+.sticky-banner.is-fixed{
+  position: fixed;
+  top: calc(var(--navH,64px) + env(safe-area-inset-top,0px));
+  left: 0; right: 0;
+  padding: var(--pad-y) 0;
+  text-align: center;
+  box-shadow: var(--shadow-1);
+}
+
+/* -------- Línea superior opcional -------- */
+.sticky-banner.with-topline > .banner-track{
+  position: relative;
+  box-shadow: 0 -var(--topline) 0 0 inset;
+}
+.sticky-banner.with-topline > .banner-track::before{
+  content:"";
+  position:absolute; left:0; right:0; top:calc(-1*var(--topline));
+  height:var(--topline);
+  background:linear-gradient(90deg,var(--pink),var(--turq));
+}
+
+/* -------- Marquee -------- */
+.banner-track{
+  display:flex;
+  gap:64px;
+  padding:0 20px;
+  align-items:center;
+  min-width:200%;
+  backface-visibility:hidden;
+  will-change:transform;
+  animation: trackScroll 24s linear infinite;
+}
+.sticky-banner:hover .banner-track{ animation-play-state: paused; }
+
+.banner-track span{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  letter-spacing:.02em;
+  opacity:.98;
+  text-shadow:0 1px 0 rgba(0,0,0,.35);
+}
+.banner-track span svg{
+  width:1em; height:1em; flex:0 0 auto;
+  filter: drop-shadow(0 1px 0 rgba(0,0,0,.25));
+}
+
+/* -------- Responsive -------- */
+@media (max-width:1024px){
+  :root{ --fs:1.1rem }
+  .banner-track{ gap:48px; padding:0 16px }
+}
+@media (max-width:768px){
+  :root{ --fs:1rem; --pad-y:12px }
+  .banner-track{ gap:36px; padding:0 12px }
+}
+@media (max-width:480px){
+  :root{ --fs:.95rem; --pad-y:10px }
+  .banner-track{ gap:26px }
+}
+
+/* -------- Accesibilidad -------- */
+@media (prefers-reduced-motion: reduce){
+  .sticky-banner::before,
+  .sticky-banner::after{ animation:none }
+  .banner-track{ animation:none; transform:none!important }
+}
+
+/* =========================
+   FIX nav + sidebar
+   ========================= */
+
+/* Navbar por encima */
+.navbar{
+  position: relative;
+  z-index: 5000; /* nav arriba */
+}
+
+/* Sidebar / Drawer por encima del banner */
+.sidebar,
+.offcanvas,
+.drawer,
+.mobile-menu{
+  position: fixed;
+  z-index: 8000 !important; /* sobre banner */
+}
+.sidebar-backdrop,
+.offcanvas-backdrop,
+.drawer-backdrop{
+  position: fixed;
+  z-index: 7000 !important; /* entre sidebar y banner */
+}
+
+/* Banner debajo del nav, visible siempre */
+.sticky-banner{ z-index: 4000; }
+@media (max-width:640px){
+  .sticky-banner{ display:block!important }
+}

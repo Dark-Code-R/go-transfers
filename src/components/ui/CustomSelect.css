@@ -1,0 +1,188 @@
+/* =========================================================
+   🎛️ CustomSelect — Styles (paleta GO TRANSFERS)
+   ========================================================= */
+
+.cselect {
+  position: relative;
+  width: 100%;
+
+  /* 🎨 Tokens (tu paleta) */
+  --cs-bg: #ffffff;
+  --cs-fg: #373a3a;
+  --cs-muted: #6b7278;
+  --cs-border: rgba(0,0,0,.08);
+  --cs-ring: rgba(0,190,204,.32);
+
+  --cs-accent: #00becc;
+  --cs-accent-2: #008fc5;
+  --cs-magenta: #a62595;
+
+  --cs-radius: 30px;
+  --cs-pad-y: 0.95rem;
+  --cs-pad-x: 1.1rem;
+  --cs-font: 1rem;
+
+  --cs-elev-1: 0 6px 16px rgba(0,0,0,.08);
+  --cs-elev-2: 0 28px 64px rgba(0,0,0,.24);
+
+  --cs-popover-bg: rgba(17,19,22,.96);
+  --cs-popover-fg: #e8f6f7;
+  --cs-popover-border: rgba(255,255,255,.12);
+
+  --cs-item-sep: rgba(255,255,255,.06);
+  --cs-item-hover: rgba(255,255,255,.08);
+  --cs-item-active-bg: rgba(0,190,204,.16);
+  --cs-item-active-outline: rgba(0,190,204,.35);
+
+  --cs-z: 80;
+}
+
+/* Trigger / Botón */
+.cselect-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+
+  background: var(--cs-bg);
+  color: var(--cs-fg);
+  font-weight: 800;
+  font-size: var(--cs-font);
+  border: 1px solid var(--cs-border);
+  border-radius: var(--cs-radius);
+  padding: var(--cs-pad-y) calc(var(--cs-pad-x) + 1.8rem) var(--cs-pad-y) var(--cs-pad-x);
+  cursor: pointer;
+  box-shadow: var(--cs-elev-1);
+  transition: transform .15s ease, box-shadow .2s ease, border-color .2s ease, background .2s ease;
+  text-align: left;
+  position: relative;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cselect-button:hover { transform: translateY(-1px); }
+.cselect-button:active { transform: translateY(0); }
+
+.cselect:focus-within .cselect-button,
+.cselect-button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--cs-ring), var(--cs-elev-1);
+}
+
+/* Caret */
+.cselect-caret {
+  position: absolute;
+  right: .9rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  line-height: 1;
+  color: var(--cs-muted);
+  pointer-events: none;
+  transition: transform .2s ease, color .2s ease;
+}
+
+.cselect-button.is-open .cselect-caret {
+  transform: translateY(-50%) rotate(180deg);
+  color: var(--cs-fg);
+}
+
+/* Label (trunca si es muy largo) */
+.cselect-label {
+  display: inline-block;
+  max-width: 92%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Popover / Lista */
+.cselect-popover {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 10px);
+  width: 100%;
+  background: var(--cs-popover-bg);
+  color: var(--cs-popover-fg);
+  border: 1px solid var(--cs-popover-border);
+  border-radius: 16px;
+  box-shadow: var(--cs-elev-2);
+  z-index: var(--cs-z);
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  /* La animación de entrada/salida la maneja anime.js, aquí solo perf */
+  will-change: opacity, transform;
+}
+
+.cselect-list {
+  margin: 0;
+  padding: .4rem 0;
+  max-height: 320px;
+  overflow: auto;
+  list-style: none;
+  scroll-behavior: smooth;
+}
+
+/* Ítem */
+.cselect-item {
+  width: 100%;
+  display: block;
+  text-align: left;
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: .98rem;
+  line-height: 1.2;
+  padding: 12px 16px 12px 52px;
+  cursor: pointer;
+  transition: background .15s ease, padding-left .15s ease, color .15s ease;
+  position: relative;
+  -webkit-tap-highlight-color: transparent;
+  opacity: 1; /* anime.js controla entrada */
+}
+
+.cselect-item::before {
+  content: "";
+  position: absolute;
+  left: 16px; top: 50%;
+  transform: translateY(-50%);
+  width: 18px; height: 18px; border-radius: 6px;
+  background: linear-gradient(135deg, var(--cs-accent) 0%, var(--cs-accent-2) 100%);
+  opacity: .95;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,.3));
+}
+
+.cselect-item:hover {
+  background: var(--cs-item-hover);
+  padding-left: 56px;
+}
+
+.cselect-item.is-active,
+.cselect-item[aria-selected="true"] {
+  background: var(--cs-item-active-bg);
+  outline: 1px solid var(--cs-item-active-outline);
+}
+
+.cselect-item + .cselect-item {
+  border-top: 1px solid var(--cs-item-sep);
+}
+
+/* Scrollbar */
+.cselect-list::-webkit-scrollbar { width: 10px; }
+.cselect-list::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--cs-accent), var(--cs-accent-2));
+  border-radius: 12px;
+}
+.cselect-list::-webkit-scrollbar-track { background: transparent; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cselect-button { font-size: .98rem; padding: .85rem 2.4rem .85rem 1rem; }
+}
+
+/* Reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  .cselect-button,
+  .cselect-popover,
+  .cselect-item { transition: none; }
+}

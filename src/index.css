@@ -1,0 +1,31 @@
+/* Tailwind base setup (si estás usando Tailwind, si no, puedes quitar estas 3 líneas) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles */
+
+/* Desactiva el modo oscuro del sistema para toda la página */
+html, body {
+  color-scheme: light;
+}
+
+html, body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+  background-color: #373a3a;
+  color: white;
+}
+
+#root {
+  min-height: 100vh;
+  
+  flex-direction: column;
+  width: 100%;
+  overflow-x: hidden;
+}

@@ -1,0 +1,39 @@
+.footer {
+  background-color: #1f2937; /* Gris oscuro (bg-gray-900) */
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  opacity: 0; /* Para animación */
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-logo {
+  height: 56px;
+  margin-bottom: 16px;
+}
+
+.footer-description {
+  color: #9ca3af; /* Gris claro */
+  font-size: 14px;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.footer-bottom {
+  border-top: 1px solid #374151; /* Gris más oscuro */
+  text-align: center;
+  padding: 16px 0;
+  font-size: 14px;
+  color: #6b7280; /* Gris medio */
+}
+
+.brand {
+  color: #00becc; /* Turquesa para resaltar marca */
+  font-weight: bold;
+}

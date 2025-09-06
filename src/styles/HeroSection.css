@@ -1,0 +1,313 @@
+/* ==========================================================================
+   CSS MEJORADO Y ACTUALIZADO
+   - AJUSTE: Autocompletado ahora muestra solo 3 items antes de hacer scroll.
+   - SOLUCIÓN DEFINITIVA: Autocompletado siempre aparece ARRIBA del campo
+     en todas las pantallas (escritorio y móvil).
+   - CORRECCIÓN: Aumentado el espacio superior en móvil para separar el título.
+   - NUEVO: Autocompletado aparece DEBAJO del campo en MÓVIL.
+   ========================================================================== */
+
+/* 🎨 VARIABLES GLOBALES Y ESTILOS BASE
+   ========================================================================== */
+:root {
+  --color-primary: #00becc;
+  --color-secondary: #a62595;
+  --color-text-light: #ffffff;
+  --color-text-dark: #1d2125;
+  --color-placeholder: #8a8f98;
+  --color-background: #000000;
+
+  --font-family-main: 'League Spartan', sans-serif;
+  
+  --border-radius-md: 18px;
+  --border-radius-lg: 20px;
+  --border-radius-full: 999px;
+
+  --shadow-input: 0 6px 16px rgba(0, 0, 0, .08);
+  --shadow-panel: 0 18px 40px rgba(0, 0, 0, .26);
+  --shadow-button: 0 14px 30px rgba(0, 190, 204, .25);
+  --text-shadow-light: 0 2px 4px rgba(0, 0, 0, 0.5);
+  --text-shadow-heavy: 0 3px 6px rgba(0, 0, 0, 0.6);
+
+  --settings-panel-height: 90px;
+}
+
+/* ====================== 🎯 HERO ====================== */
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-family-main);
+  padding: calc(var(--settings-panel-height) + 2rem) 1.5rem 4rem; 
+  z-index: 10;
+  color: var(--color-text-light);
+  background: var(--color-background);
+}
+
+.hero-bg-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.hero-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,.25), rgba(0,0,0,.45)); z-index: 1; }
+.hero-content-wrapper { position: relative; z-index: 3; width: 100%; max-width: 1400px; display: flex; flex-direction: column; align-items: center; gap: 1.6rem; }
+.left-panel, .right-panel { display: flex; flex-direction: column; align-items: center; width: 100%; }
+.hero-presentation { position: relative; z-index: 3; width: 100%; text-align: center; margin: 0 0 1rem; }
+.hero-title { font-size: clamp(2.2rem, 6vw, 4.5rem); font-weight: 900; letter-spacing: .03em; line-height: 1.1; margin-bottom: 1rem; color: var(--color-primary); text-transform: uppercase; text-shadow: var(--text-shadow-heavy); }
+.hero-title .highlight-text { color: var(--color-text-light); }
+.hero-description { font-size: clamp(1.05rem, 2vw, 1.2rem); color: #f5f7f8; line-height: 1.7; max-width: 550px; text-shadow: var(--text-shadow-light); }
+
+
+/* =================== 📋 Formulario =================== */
+.form-wrapper { position: relative; z-index: 4; width: 100%; display: flex; justify-content: center; }
+.form-container {
+  --panel-pad: 14px;
+  --input-h: 40px;
+  --input-fs: 14px;
+  --btn-h: 42px;
+  --btn-fs: 15px;
+
+  position: relative;
+  background: rgba(255, 255, 255, .14);
+  padding: var(--panel-pad);
+  border-radius: var(--border-radius-lg);
+  max-width: 460px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .26);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, .28);
+  overflow: visible;
+}
+
+.form-input-icon {
+  position: relative;
+  display:flex;align-items:center;
+  background:#ffffff;border-radius:var(--border-radius-md);
+  height:var(--input-h);border:1px solid rgba(0,0,0,.06);box-shadow:var(--shadow-input);
+}
+.form-select,
+.form-input-icon input { width: 100%; height: var(--input-h); padding: 0 1rem; font-size: var(--input-fs); border-radius: var(--border-radius-md); border: none; outline: none; background: #fff; color: var(--color-text-dark); }
+.form-select:focus,
+.form-input-icon input:focus { box-shadow: 0 0 0 3px rgba(0, 190, 204, .22); }
+.form-select { -webkit-appearance: none; appearance: none; font-weight: 800; padding-right: 2.6rem; border: 1px solid rgba(0,0,0,.06); box-shadow: var(--shadow-input); background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%231d2125' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'/></svg>"); background-repeat:no-repeat; background-position:right 12px center; background-size:16px; }
+.passenger-control { display:flex;justify-content:space-between;align-items:center; background:#ffffff;border-radius:var(--border-radius-md); padding:0 .8rem;height:var(--input-h);color:var(--color-text-dark);font-weight:800; border:1px solid rgba(0,0,0,.06);box-shadow:var(--shadow-input);gap:6px; }
+.passenger-control button { background:#f4f6f8;border:1px solid rgba(0,0,0,.06);width:32px;height:32px; border-radius:var(--border-radius-full);display:grid;place-items:center;color:var(--color-text-dark);cursor:pointer; transition:transform .18s ease, background .18s ease; }
+.passenger-control button:hover {transform:scale(1.04);background:#eef1f3;}
+.passenger-control > button svg, .passenger-control > span svg { width:16px;height:16px; }
+.form-input-icon input {background:transparent;color:#111;flex:1;padding-right:2.6rem;}
+.form-input-icon input::placeholder {color:var(--color-placeholder);}
+.form-input-icon input:disabled {color:#616161;opacity:.9;cursor:not-allowed;}
+.form-input-icon > svg:first-of-type { margin: 0 .8rem; opacity:.9;}
+.gps-btn { position:absolute;right:6px;top:50%;transform:translateY(-50%); background:transparent;border:none;cursor:pointer;padding:6px;border-radius:10px; display:grid;place-items:center; transition:background .18s ease, transform .18s ease; }
+.gps-btn:hover {background:rgba(0,0,0,.08);transform:translateY(-50%) scale(1.04);}
+.quote-button { background:linear-gradient(90deg, var(--color-secondary), var(--color-primary)); color:var(--color-text-light);font-weight:900;font-size:var(--btn-fs); height:var(--btn-h);border:none;border-radius:var(--border-radius-lg);cursor:pointer; letter-spacing:.2px; transition:transform .18s ease, filter .22s ease, box-shadow .22s ease; box-shadow:var(--shadow-button); }
+.quote-button:hover {background:linear-gradient(90deg, #9e38a5, #008fc5);transform:translateY(-2px);filter:brightness(1.05);}
+
+
+/* ================= 🔎 AUTOCOMPLETADO (SIEMPRE ARRIBA) ================= */
+
+/* ✅ SOLUCIÓN: Elevar el campo activo para que el autocompletado se vea */
+.form-input-icon:focus-within {
+  z-index: 10;
+}
+
+.autocomplete-panel {
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 50;
+  max-height: 140px; 
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: var(--border-radius-md);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  box-shadow: 0 -12px 32px rgba(0, 0, 0, 0.15);
+  padding: 6px;
+  animation: fadeInUp 0.2s ease-out;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ✅ NUEVA ANIMACIÓN PARA MÓVIL */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+.autocomplete-item { width: 100%; display: flex; align-items: center; text-align: left; padding: 12px 16px; font-size: 0.95rem; color: var(--color-text-dark); background: transparent; border: none; border-radius: 12px; cursor: pointer; transition: background-color .15s ease; }
+.autocomplete-item.is-active,
+.autocomplete-item:hover { background-color: rgba(0, 190, 204, .1); }
+.autocomplete-item + .autocomplete-item { margin-top: 2px; }
+.autocomplete-item mark { background: transparent; color: var(--color-primary); font-weight: 900; padding: 0; }
+
+
+/* ================= 🚗 Ruta y auto ================= */
+.car-route-wrapper { position: relative; width: 100%; max-width: 1200px; aspect-ratio: 16/9; display: flex; justify-content: center; align-items: center; margin-top: 1.6rem; z-index: 2; overflow: hidden; }
+.route-line { width: 100%; height: 100%; object-fit: contain; }
+.hero-car { position: absolute; bottom: 10%; left: 50%; transform: translateX(-50%); width: 30%; max-width: 420px; height: auto; object-fit: contain; filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .5)); }
+
+
+/* ================= 💻 RESPONSIVE Y MEJORAS DE ESCRITORIO ================= */
+@media (min-width: 769px) {
+  .hero-section { min-height: 105vh; padding-top: calc(var(--settings-panel-height) + 2rem); padding-bottom: 2rem; }
+  .hero-content-wrapper { flex-direction: row; justify-content: space-between; align-items: center; }
+  .left-panel { align-items: flex-start; width: 45%; padding-left: 1.5rem; }
+  .right-panel { width: 50%; }
+  .hero-presentation { text-align: left; }
+  .form-container { max-width: 500px; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; --panel-pad: 20px; --input-h: 46px; --btn-h: 48px; --input-fs: 15px; }
+  .form-input-icon, .quote-button { grid-column: 1 / -1; }
+}
+
+
+/* ================= 📱 DISEÑO PARA MÓVILES (HASTA 768px) ================= */
+@media (max-width: 768px) {
+  .hero-section {
+    padding-top: calc(var(--settings-panel-height) + 3rem);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .hero-title { font-size: 1.9rem; }
+  .hero-description { font-size: .98rem; }
+  .form-container { gap: .7rem; max-width: 92vw; --input-h: 44px; --btn-h: 46px; }
+  .hero-car { width: 44%; bottom: 8%; }
+
+  /* ✅ AJUSTE AUTOCOMPLETADO EN MÓVIL */
+  .autocomplete-panel {
+    bottom: auto; /* Desactivamos la regla 'bottom' */
+    top: calc(100% + 4px); /* Lo posicionamos debajo del input */
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15); /* Sombra hacia abajo */
+    animation: fadeInDown 0.2s ease-out; /* Nueva animación */
+  }
+}
+
+
+/* ================= 🚀 OPTIMIZACIÓN Y ACCESIBILIDAD ================= */
+@media (prefers-reduced-motion:reduce) {
+  .hero-bg-video, .hero-car, .quote-button, .form-container, .autocomplete-panel { transition:none; animation:none; }
+}
+.hero-bg-video, .route-line, .hero-car, .hero-presentation, .form-container, .quote-button { will-change:transform,opacity; }
+
+
+/* ================== 📌 SettingsPanel fijo ================== */
+.settings-panel { 
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  height: var(--settings-panel-height); 
+  z-index: 1000; 
+  background: linear-gradient(90deg, #00aecd, #a62595); 
+  color: #fff; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+}
+/* =========================================================
+   FIX: CustomSelect claro y que NO se oscurezca al abrir/click
+   (solo dentro del formulario del hero)
+   ========================================================= */
+
+/* 1) Tokens claros */
+.form-container .cselect{
+  --cs-bg:#ffffff;
+  --cs-fg:#1f2a2e;
+  --cs-muted:#6f7a80;
+  --cs-border:rgba(0,0,0,.12);
+  --cs-ring:rgba(0,143,197,.22);
+
+  --cs-popover-bg:#ffffff;
+  --cs-popover-fg:#1f2a2e;
+  --cs-popover-border:rgba(0,0,0,.12);
+
+  --cs-item-sep:rgba(0,0,0,.06);
+  --cs-item-hover:rgba(0,0,0,.04);
+  --cs-item-active-bg:#e9f8fb;
+  --cs-item-active-outline:rgba(0,143,197,.42);
+}
+
+/* 2) Trigger SIEMPRE blanco (normal/hover/focus/abierto) */
+.form-container .cselect-button,
+.form-container .cselect-button:hover,
+.form-container .cselect-button:active,
+.form-container .cselect-button.is-open,
+.form-container .cselect:focus-within .cselect-button{
+  background:#ffffff !important;
+  color:var(--cs-fg) !important;
+  border:1px solid var(--cs-border) !important;
+}
+
+/* sombras (halo solo en focus) */
+.form-container .cselect-button{ box-shadow:0 6px 16px rgba(0,0,0,.08); }
+.form-container .cselect:focus-within .cselect-button{
+  box-shadow:0 0 0 3px rgba(0,190,204,.22), 0 6px 16px rgba(0,0,0,.08);
+}
+
+/* caret gris */
+.form-container .cselect-caret{ color:#8a949a !important; }
+
+/* 3) Popover claro */
+.form-container .cselect-popover{
+  background:var(--cs-popover-bg) !important;
+  color:var(--cs-popover-fg) !important;
+  border:1px solid var(--cs-popover-border) !important;
+  border-radius:16px;
+  box-shadow:0 22px 48px rgba(0,0,0,.14);
+  backdrop-filter:none;
+}
+
+/* 4) Ítems */
+.form-container .cselect-item{ color:var(--cs-popover-fg); }
+.form-container .cselect-item:hover{ background:var(--cs-item-hover); }
+.form-container .cselect-item.is-active,
+.form-container .cselect-item[aria-selected="true"]{
+  background:var(--cs-item-active-bg);
+  outline:1px solid var(--cs-item-active-outline);
+}
+.form-container .cselect-item::before{
+  background:linear-gradient(135deg,#00becc 0%,#008fc5 100%);
+  opacity:.9;
+  box-shadow:0 1px 2px rgba(0,0,0,.15);
+}
+
+/* 5) Última red por si algún estilo global sigue forzando oscuro */
+.hero-section .form-container .cselect-button.is-open{
+  background:#ffffff !important;
+  color:var(--cs-fg) !important;
+}
+/* ✅ FIX: el campo (origen/destino) siempre claro */
+.form-container .form-input-icon { 
+  background: #fff !important;
+}
+
+.form-container .form-input-icon input {
+  background: #fff !important;
+  color: var(--color-text-dark) !important;
+  flex: 1;
+  padding-right: 2.6rem;
+}
+
+/* foco */
+.form-container .form-input-icon:focus-within,
+.form-container .form-input-icon input:focus {
+  background: #fff !important;
+  box-shadow: 0 0 0 3px rgba(0,190,204,.22);
+}
+
+/* autofill Chrome/Safari */
+.form-container .form-input-icon input:-webkit-autofill,
+.form-container .form-input-icon input:-webkit-autofill:hover,
+.form-container .form-input-icon input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--color-text-dark);
+  transition: background-color 9999s ease-in-out 0s;
+  box-shadow: 0 0 0 1000px #ffffff inset !important;
+}

@@ -1,0 +1,263 @@
+.services-section {
+  text-align: center;
+  padding: 60px 20px;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+  overflow: hidden;        /* recorta el video si sobresale */
+  isolation: isolate;      /* crea un stacking context propio */
+
+  /* Fallback si el video no carga (opcional) */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* background-attachment: fixed;  // no aplica con video */
+}
+
+/* === VIDEO DE FONDO === */
+.services-bg-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* rellena sin deformar (recorta lo que sobre) */
+  object-position: center;
+  z-index: 0;               /* debajo del overlay y contenido */
+  pointer-events: none;     /* no captura clics */
+}
+
+/* Si el video es vertical y en desktop se deforma, usar contain + bandas */
+@media (min-width: 1025px) and (max-aspect-ratio: 3/4) {
+  .services-bg-video {
+    object-fit: contain;
+    background: #000;       /* bandas laterales negras */
+  }
+}
+
+/* Overlay encima del video */
+.services-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1;               /* sobre el video */
+}
+
+/* Contenido por encima del overlay */
+.services-title,
+.services-description,
+.services-grid {
+  position: relative;
+  z-index: 2;
+}
+
+/* Título principal */
+.services-title {
+  font-size: 2.6rem; /* Más impactante */
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* Subtítulo */
+.services-description {
+  max-width: 720px;
+  margin: 0 auto 50px auto;
+  color: #f2f2f2;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* GRID de tarjetas */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  justify-content: center;
+}
+
+/* Tarjetas */
+.service-card {
+  background: rgba(55, 58, 58, 0.9); /* Un poco más transparente para efecto elegante */
+  border-radius: 18px;
+  padding: 30px 20px;
+  position: relative;
+  overflow: hidden;
+  min-height: 280px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover elegante */
+.service-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 190, 204, 0.4);
+}
+
+/* Títulos de tarjeta */
+.service-card-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #00becc;
+  margin-bottom: 6px;
+}
+
+.service-card-sub {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #a62595;
+}
+
+/* SVG de ruta */
+.service-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;               /* por debajo de los marcadores (z-index:2) */
+}
+
+.route-path {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.3));
+}
+
+/* Marcadores */
+.marker {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  color: #373a3a;
+  padding: 8px 14px;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  gap: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  white-space: nowrap;
+  z-index: 2;               /* sobre el SVG */
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  color: #a62595;
+}
+
+/* Posiciones fijas (mantengo tu lógica) */
+.marker-start {
+  top: 70%;
+  left: 5%;
+}
+
+.marker-end {
+  top: 25%;
+  right: 5%;
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+  .marker-start { top: 72%; left: 8%; }
+  .marker-end   { top: 28%; right: 8%; }
+}
+
+@media (max-width: 768px) {
+  .services-title { font-size: 2rem; }
+  .services-description { font-size: 1rem; }
+
+  .marker-start {
+    top: 75%;
+    left: 10%;
+    font-size: 0.8rem;
+    padding: 6px 10px;
+  }
+  .marker-end {
+    top: 32%;
+    right: 10%;
+    font-size: 0.8rem;
+    padding: 6px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .marker-start {
+    top: 78%;
+    left: 12%;
+    font-size: 0.7rem;
+    padding: 5px 8px;
+  }
+  .marker-end {
+    top: 38%;
+    right: 12%;
+    font-size: 0.7rem;
+    padding: 5px 8px;
+  }
+}
+
+/* Reduce Motion: quita transiciones del video si el usuario lo pide */
+@media (prefers-reduced-motion: reduce) {
+  .services-bg-video { transition: none; animation: none; }
+}
+/* === Carretera (3 capas) === */
+.road-edge {
+  stroke: rgba(0,0,0,.28);     /* sombra/borde exterior */
+  stroke-width: 22px;          /* ancho del borde */
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,.35));
+}
+
+.road-body {
+  stroke: #00becc;             /* cinta turquesa */
+  stroke-width: 16px;          /* ancho de la carretera */
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.road-center {
+  stroke: #ffffff;             /* línea central */
+  stroke-width: 4px;
+  stroke-dasharray: 14 12;     /* guiones */
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: .95;
+}
+
+/* Si aún usas la antigua path única, escóndela */
+.route-path { display: none; }
+/* Carretera: 3 capas */
+.road-edge{
+  stroke: rgba(0,0,0,.28);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,.35));
+}
+.road-body{
+  /* el color se define con el gradient inline: stroke="url(#roadGradX)" */
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.road-center{
+  stroke: #ffffff;
+  stroke-dasharray: 14 12;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: .95;
+  animation: roadDash 1.6s linear infinite; /* guiones en movimiento */
+}
+.mask-body{
+  /* solo para máscara de recorte del centro */
+  stroke: #fff;
+}
+
+@keyframes roadDash { to { stroke-dashoffset: -80; } }
+
+/* si todavía tienes .route-path, la ocultas */
+.route-path { display: none; }

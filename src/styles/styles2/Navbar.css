@@ -1,0 +1,91 @@
+/* ===== RESET / BASE ===== */
+:root{
+  --brand-turq:#00becc;
+  --brand-sky:#008fc5;
+  --brand-pink:#a62595;
+  --brand-pink-soft:#9e38a5;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background:#fff; /* si usas layout oscuro, cámbialo a #0e0f11 */
+}
+
+/* 🧠 Evitar que el contenido quede oculto bajo el navbar fijo */
+body.has-fixed-navbar {
+  padding-top: 72px; /* igual al alto del navbar (ver .navbar height) */
+}
+
+/* ===== NAVBAR MINIMAL ===== */
+.navbar{
+  position: fixed; top:0; left:0; right:0;
+  z-index: 999;
+  display:flex; align-items:center; justify-content:center;
+  height: 72px; /* alto estable para evitar CLS */
+  padding: 0 1.5rem;
+  background:#ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,.08);
+  transition: background .25s ease, box-shadow .25s ease, height .25s ease;
+}
+
+/* Estado al hacer scroll */
+.navbar.scrolled{
+  background:#f8f8f8;
+  box-shadow: 0 4px 12px rgba(0,0,0,.12);
+  height: 66px; /* un poco más compacto */
+}
+
+/* Contenedor interno */
+.navbar-container{
+  width:100%;
+  max-width:1200px;
+  display:flex;
+  align-items:center;
+  justify-content:center; /* centrado puro (logo centrado) */
+  position: relative;
+}
+
+/* Logo */
+.navbar-logo{
+  display:block;
+  height: 42px;           /* tamaño visual equilibrado */
+  width: auto;
+  object-fit: contain;
+  will-change: transform; /* micro-opt */
+  transition: transform .2s ease;
+}
+.navbar.scrolled .navbar-logo{ transform: scale(.96); }
+
+/* ===== LÍNEA DEGRADADA ANIMADA (marca) ===== */
+.gradient-bar{
+  position:absolute;
+  bottom:0; left:0; width:100%; height:4px;
+  background: linear-gradient(90deg,
+    var(--brand-turq),
+    var(--brand-sky) 33%,
+    var(--brand-pink) 66%,
+    var(--brand-pink-soft)
+  );
+  background-size: 300% 300%;
+  animation: gradientMove 6s ease-in-out infinite alternate;
+}
+
+/* Respeta accesibilidad: reducir animaciones si el usuario lo pide */
+@media (prefers-reduced-motion: reduce){
+  .gradient-bar{ animation: none; }
+}
+
+@keyframes gradientMove{
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width:768px){
+  .navbar { padding: 0 1rem; }
+  body.has-fixed-navbar { padding-top: 66px; }
+}

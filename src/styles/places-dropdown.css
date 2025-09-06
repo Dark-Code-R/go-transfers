@@ -1,0 +1,28 @@
+.places-container {
+  position: relative;
+  width: 100%;
+}
+
+.places-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 1000;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.places-dropdown li {
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+}
+
+.places-dropdown li:hover {
+  background-color: #f0f0f0;
+}

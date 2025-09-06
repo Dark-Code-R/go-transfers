@@ -1,0 +1,140 @@
+/* =================== Settings Panel =================== */
+
+.card {
+  background-color: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-top: 2rem;
+  box-shadow: var(--shadow-1);
+}
+
+.card__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.card h2 {
+  font-size: clamp(22px, 2vw, 28px);
+  color: var(--turq);
+  margin: 0;
+  font-weight: 700;
+}
+
+.card h3 {
+  font-size: 1.25rem;
+  color: var(--white);
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.settings-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.settings-form label {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.settings-form span {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.settings-form input[type="text"],
+.settings-form input[type="tel"],
+.settings-form input[type="email"],
+.settings-form input[type="number"] {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--white);
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.settings-form input[type="text"]:focus,
+.settings-form input[type="tel"]:focus,
+.settings-form input[type="email"]:focus,
+.settings-form input[type="number"]:focus {
+  outline: none;
+  border-color: var(--turq);
+}
+
+.settings-form input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: var(--turq);
+}
+
+.settings-form .btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  background: var(--pink);
+  color: var(--white);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.settings-form .btn--primary {
+  background: linear-gradient(90deg, var(--turq), var(--sky));
+  color: #081416;
+}
+
+.settings-form .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 190, 204, 0.3);
+}
+
+.settings-form .btn:disabled {
+  background: rgba(150, 150, 150, 0.2);
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.grid3 {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr 140px 160px;
+}
+
+.mt16 { margin-top: 16px; }
+.mt24 { margin-top: 24px; }
+.mb16 { margin-bottom: 16px; }
+
+hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.empty {
+  color: var(--muted);
+  text-align: center;
+  padding: 2rem 0;
+}
+
+@media (max-width: 768px) {
+  .grid3 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid3 label {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,2137 @@
+[
+  {
+    "name": "Yalmakan",
+    "lat": 21.0455612,
+    "lon": -86.7825926
+  },
+  {
+    "name": "Westin Resort Cancun",
+    "lat": 21.0391407,
+    "lon": -86.7821179
+  },
+  {
+    "name": "Club Med",
+    "lat": 21.0345852,
+    "lon": -86.7796683
+  },
+  {
+    "name": "Solymar",
+    "lat": 21.0524608,
+    "lon": -86.7819354
+  },
+  {
+    "name": "Hotel NYX Cancun",
+    "lat": 21.1142927,
+    "lon": -86.7586735
+  },
+  {
+    "name": "Wish Tulum",
+    "lat": 20.2103555,
+    "lon": -87.4524803
+  },
+  {
+    "name": "GR Solaris",
+    "lat": 21.0550291,
+    "lon": -86.7815017
+  },
+  {
+    "name": "Hotel Krystal Cancún",
+    "lat": 21.1339517,
+    "lon": -86.7449979
+  },
+  {
+    "name": "Krystal Altitude Cancún",
+    "lat": 21.1346043,
+    "lon": -86.7431317
+  },
+  {
+    "name": "Dreams Tulum Resort & spa",
+    "lat": 20.2543195,
+    "lon": -87.403554
+  },
+  {
+    "name": "Secrets Akumal Riviera Maya",
+    "lat": 20.3962152,
+    "lon": -87.317926
+  },
+  {
+    "name": "Moon Palace Nizuc",
+    "lat": 20.9814666,
+    "lon": -86.8296482
+  },
+  {
+    "name": "Moon Palace The Grand",
+    "lat": 20.9755691,
+    "lon": -86.8327944
+  },
+  {
+    "name": "Jade",
+    "lat": 21.0329666,
+    "lon": -86.7792375
+  },
+  {
+    "name": "Marina El Cid Resort",
+    "lat": 20.8341884,
+    "lon": -86.8899206
+  },
+  {
+    "name": "Iberostar Selection Cancun",
+    "lat": 21.0672405,
+    "lon": -86.7785114
+  },
+  {
+    "name": "Gran Bahia Principe Akumal",
+    "lat": 20.3598521,
+    "lon": -87.3338667
+  },
+  {
+    "name": "Gran Bahia Principe Tulum",
+    "lat": 20.3683867,
+    "lon": -87.3318483
+  },
+  {
+    "name": "Royal Solaris Cancun",
+    "lat": 21.0495702,
+    "lon": -86.7824715
+  },
+  {
+    "name": "Sun Palace",
+    "lat": 21.044135,
+    "lon": -86.7825747
+  },
+  {
+    "name": "Now Emerald Cancun",
+    "lat": 21.0538516,
+    "lon": -86.7815753
+  },
+  {
+    "name": "Paradisus Cancún",
+    "lat": 21.0836032,
+    "lon": -86.7720649
+  },
+  {
+    "name": "Hotel Riu Cancun",
+    "lat": 21.1380149,
+    "lon": -86.7488381
+  },
+  {
+    "name": "Aquatech Villas de Rosa Resort",
+    "lat": 20.3729967,
+    "lon": -87.328026
+  },
+  {
+    "name": "Hotel Club Akumal Caribe Villas Maya",
+    "lat": 20.3969472,
+    "lon": -87.3146518
+  },
+  {
+    "name": "Holiday Inn Express",
+    "lat": 19.3958401,
+    "lon": -99.17471
+  },
+  {
+    "name": "Na Balam",
+    "lat": 21.2616218,
+    "lon": -86.7495942
+  },
+  {
+    "name": "Kempinski Hotel Cancún",
+    "lat": 21.0932159,
+    "lon": -86.768063
+  },
+  {
+    "name": "Gran Oasis Cancun",
+    "lat": 21.0778379,
+    "lon": -86.7747269
+  },
+  {
+    "name": "Seadust Cancun Family Resort",
+    "lat": 21.0688315,
+    "lon": -86.7780022
+  },
+  {
+    "name": "Seadust Cancun Family Resort",
+    "lat": 21.0691436,
+    "lon": -86.778868
+  },
+  {
+    "name": "Moon Palace Sunrise",
+    "lat": 20.9882898,
+    "lon": -86.8277101
+  },
+  {
+    "name": "Hyatt Ziva Cancun",
+    "lat": 21.1358966,
+    "lon": -86.7418761
+  },
+  {
+    "name": "Fiesta Americana Coral Beach",
+    "lat": 21.135968,
+    "lon": -86.7448833
+  },
+  {
+    "name": "Condominios Maralago",
+    "lat": 21.1301675,
+    "lon": -86.7491063
+  },
+  {
+    "name": "Fiesta Americana Villas Cancun",
+    "lat": 21.1388111,
+    "lon": -86.7515605
+  },
+  {
+    "name": "Hotel Riu Palace Las Americas",
+    "lat": 21.1388799,
+    "lon": -86.7502891
+  },
+  {
+    "name": "Hotel Riu Caribe",
+    "lat": 21.1429939,
+    "lon": -86.7747063
+  },
+  {
+    "name": "Melody Maker Cancun",
+    "lat": 21.1128283,
+    "lon": -86.7594359
+  },
+  {
+    "name": "The Westin Lagunamar",
+    "lat": 21.1091501,
+    "lon": -86.7614885
+  },
+  {
+    "name": "Secrets The Vine Cancún ",
+    "lat": 21.0913012,
+    "lon": -86.7692711
+  },
+  {
+    "name": "Golden Parnassus",
+    "lat": 21.0919305,
+    "lon": -86.768783
+  },
+  {
+    "name": "The Royal Sands",
+    "lat": 21.0979435,
+    "lon": -86.7665748
+  },
+  {
+    "name": "Las Arenas Reales",
+    "lat": 21.098858,
+    "lon": -86.7657574
+  },
+  {
+    "name": "Hotel Flamingo",
+    "lat": 21.117708,
+    "lon": -86.7566741
+  },
+  {
+    "name": "Gran Caribe Resort",
+    "lat": 21.1209601,
+    "lon": -86.7550875
+  },
+  {
+    "name": "Le Blanc Spa Resort",
+    "lat": 21.1253853,
+    "lon": -86.7526241
+  },
+  {
+    "name": "Emporio Cancun",
+    "lat": 21.0732077,
+    "lon": -86.7758638
+  },
+  {
+    "name": "Iberostar Selection Coral Cancun",
+    "lat": 21.0676016,
+    "lon": -86.7779178
+  },
+  {
+    "name": "Hilton Cancun Mar Caribe All-Inclusive Resort",
+    "lat": 21.0716764,
+    "lon": -86.7762288
+  },
+  {
+    "name": "The Royal Islander",
+    "lat": 21.0701263,
+    "lon": -86.7768361
+  },
+  {
+    "name": "Iberostar",
+    "lat": 21.0658136,
+    "lon": -86.7789923
+  },
+  {
+    "name": "Iberostar",
+    "lat": 21.0653608,
+    "lon": -86.7790327
+  },
+  {
+    "name": "Iberostar",
+    "lat": 21.0649158,
+    "lon": -86.778857
+  },
+  {
+    "name": "Iberostar",
+    "lat": 21.0652073,
+    "lon": -86.7780609
+  },
+  {
+    "name": "Iberostar",
+    "lat": 21.0647349,
+    "lon": -86.7782311
+  },
+  {
+    "name": "City Express",
+    "lat": 19.364741,
+    "lon": -99.182251
+  },
+  {
+    "name": "Now Jade Resort",
+    "lat": 20.8291309,
+    "lon": -86.8949353
+  },
+  {
+    "name": "Dreams Riviera Cancun Resort & Spa",
+    "lat": 20.8719467,
+    "lon": -86.8674078
+  },
+  {
+    "name": "Hyatt Ziva Riviera Cancun",
+    "lat": 20.8951138,
+    "lon": -86.8583699
+  },
+  {
+    "name": "Palmar Beach Riviera Maya",
+    "lat": 20.8964585,
+    "lon": -86.8566594
+  },
+  {
+    "name": "Excellence Playa Mujeres",
+    "lat": 21.243657,
+    "lon": -86.8055149
+  },
+  {
+    "name": "Beachscape Kin Ha Villas & Suites",
+    "lat": 21.1360619,
+    "lon": -86.7537212
+  },
+  {
+    "name": "Hotel Fiesta Americana Condesa",
+    "lat": 21.0810605,
+    "lon": -86.7730476
+  },
+  {
+    "name": "JW Marriott Cancun Resort",
+    "lat": 21.0874768,
+    "lon": -86.7707158
+  },
+  {
+    "name": "Marriott Cancun Resort",
+    "lat": 21.0861648,
+    "lon": -86.7710637
+  },
+  {
+    "name": "coco limited",
+    "lat": 20.1607593,
+    "lon": -87.4541626
+  },
+  {
+    "name": "Grand Residences by Royal Resorts.",
+    "lat": 20.8273201,
+    "lon": -86.8968247
+  },
+  {
+    "name": "El Diplomático",
+    "lat": 19.3806315,
+    "lon": -99.1770746
+  },
+  {
+    "name": "Zazil Kin",
+    "lat": 20.2069197,
+    "lon": -87.432026
+  },
+  {
+    "name": "Hotel Crucero Tulum",
+    "lat": 20.219273,
+    "lon": -87.4364599
+  },
+  {
+    "name": "Dos Playas",
+    "lat": 21.1397068,
+    "lon": -86.7704461
+  },
+  {
+    "name": "Isla Mujeres Palace Hotel",
+    "lat": 21.2184942,
+    "lon": -86.7285753
+  },
+  {
+    "name": "Comfort Inn Cancun",
+    "lat": 21.0443288,
+    "lon": -86.8499617
+  },
+  {
+    "name": "FlowSuites WTC",
+    "lat": 19.3949068,
+    "lon": -99.1758289
+  },
+  {
+    "name": "Fiesta Americana",
+    "lat": 19.3959735,
+    "lon": -99.1742328
+  },
+  {
+    "name": "Suites del Parque",
+    "lat": 19.3941568,
+    "lon": -99.1755041
+  },
+  {
+    "name": "Hotel Vermont",
+    "lat": 19.3975164,
+    "lon": -99.172671
+  },
+  {
+    "name": "INTERCONTINENTAL PRESIDENTE CANCUN RESORT",
+    "lat": 21.1356094,
+    "lon": -86.7547767
+  },
+  {
+    "name": "Bell Air Cancun",
+    "lat": 21.0467528,
+    "lon": -86.7826606
+  },
+  {
+    "name": "Occidental Costa Cancún",
+    "lat": 21.1450668,
+    "lon": -86.788946
+  },
+  {
+    "name": "Holiday Inn Coyoacán",
+    "lat": 19.3632711,
+    "lon": -99.1432449
+  },
+  {
+    "name": "Hotel Pasadena",
+    "lat": 19.3778411,
+    "lon": -99.1866964
+  },
+  {
+    "name": "Casa de los Sueños",
+    "lat": 21.2104024,
+    "lon": -86.7212926
+  },
+  {
+    "name": "Holiday Inn Ciudad de México Trade Center",
+    "lat": 19.3879404,
+    "lon": -99.1866211
+  },
+  {
+    "name": "Casa Villa Flor de Mayo",
+    "lat": 20.2032288,
+    "lon": -87.4692185
+  },
+  {
+    "name": "Sol Dorado",
+    "lat": 21.2572376,
+    "lon": -86.7471121
+  },
+  {
+    "name": "Hampton Inn",
+    "lat": 21.1110589,
+    "lon": -86.8406065
+  },
+  {
+    "name": "Hotel La Joya",
+    "lat": 21.2088359,
+    "lon": -86.7200582
+  },
+  {
+    "name": "Hotel Corona Real",
+    "lat": 19.375247,
+    "lon": -99.1861502
+  },
+  {
+    "name": "Los Lirios",
+    "lat": 20.1555292,
+    "lon": -87.4561661
+  },
+  {
+    "name": "La Quinta by Wyndham Cancún",
+    "lat": 21.1519331,
+    "lon": -86.8242546
+  },
+  {
+    "name": "Hacienda de Castilla",
+    "lat": 21.1742988,
+    "lon": -86.8222269
+  },
+  {
+    "name": "Ambiance Suites Cancún",
+    "lat": 21.1509862,
+    "lon": -86.8254323
+  },
+  {
+    "name": "Hotel Riu Dunamar",
+    "lat": 21.3044647,
+    "lon": -86.8141132
+  },
+  {
+    "name": "Hotel Riu Palace Costa Mujeres",
+    "lat": 21.3015256,
+    "lon": -86.814892
+  },
+  {
+    "name": "Hotel Aranjuez",
+    "lat": 19.4018384,
+    "lon": -99.1373271
+  },
+  {
+    "name": "Sunset Royal Beach Resort",
+    "lat": 21.1264749,
+    "lon": -86.7522687
+  },
+  {
+    "name": "Hotel Plaza Caribe",
+    "lat": 21.1646524,
+    "lon": -86.8269732
+  },
+  {
+    "name": "Live Aqua Beach Resort",
+    "lat": 21.1072245,
+    "lon": -86.7625067
+  },
+  {
+    "name": "Club Regina Cancun",
+    "lat": 21.0404064,
+    "lon": -86.7822977
+  },
+  {
+    "name": "Casa Malix",
+    "lat": 20.861587,
+    "lon": -86.8990165
+  },
+  {
+    "name": "Beach Palace",
+    "lat": 21.1137827,
+    "lon": -86.7590545
+  },
+  {
+    "name": "Paraiso de la Bonita",
+    "lat": 20.9125228,
+    "lon": -86.8468004
+  },
+  {
+    "name": "Palmar Beach Riviera Maya",
+    "lat": 20.9048193,
+    "lon": -86.8475388
+  },
+  {
+    "name": "Ocean Coral & Turquesa",
+    "lat": 20.8841934,
+    "lon": -86.8647178
+  },
+  {
+    "name": "Excellence Riviera Cancun",
+    "lat": 20.8755091,
+    "lon": -86.8664084
+  },
+  {
+    "name": "Marina El Cid Resort",
+    "lat": 20.8347893,
+    "lon": -86.8897753
+  },
+  {
+    "name": "Dreams Sapphire Resort & Spa",
+    "lat": 20.8792217,
+    "lon": -86.8661345
+  },
+  {
+    "name": "Hotel Florencia",
+    "lat": 21.5030869,
+    "lon": -103.5504977
+  },
+  {
+    "name": "Maria's Kan Kin",
+    "lat": 21.2113625,
+    "lon": -86.7217948
+  },
+  {
+    "name": "The Beloved Hotel Playa Mujeres",
+    "lat": 21.2413059,
+    "lon": -86.8051792
+  },
+  {
+    "name": "Aloft Tulum",
+    "lat": 20.2054966,
+    "lon": -87.4507247
+  },
+  {
+    "name": "Xibalba",
+    "lat": 20.2125435,
+    "lon": -87.4561539
+  },
+  {
+    "name": "Hotel Rocamar",
+    "lat": 21.2567283,
+    "lon": -86.7451985
+  },
+  {
+    "name": "Finest Playa Mujeres",
+    "lat": 21.2447319,
+    "lon": -86.8058883
+  },
+  {
+    "name": "Mi Casa del Mar",
+    "lat": 20.3984761,
+    "lon": -87.3095539
+  },
+  {
+    "name": "Fairfield Inn & Suites Cancun Airport",
+    "lat": 21.0507102,
+    "lon": -86.8496979
+  },
+  {
+    "name": "Vista del Mar",
+    "lat": 20.4042024,
+    "lon": -87.30965
+  },
+  {
+    "name": "La Iguana & La Sirena",
+    "lat": 20.4074876,
+    "lon": -87.304491
+  },
+  {
+    "name": "La Joya",
+    "lat": 20.4061417,
+    "lon": -87.3083852
+  },
+  {
+    "name": "La Mirage",
+    "lat": 20.4070268,
+    "lon": -87.3071245
+  },
+  {
+    "name": "Nah-Hah",
+    "lat": 20.4073187,
+    "lon": -87.3034493
+  },
+  {
+    "name": "Casa Jaguar",
+    "lat": 20.4077841,
+    "lon": -87.303201
+  },
+  {
+    "name": "La Bahia",
+    "lat": 20.4058207,
+    "lon": -87.3090004
+  },
+  {
+    "name": "Yalku Cai",
+    "lat": 20.408254,
+    "lon": -87.3030939
+  },
+  {
+    "name": "Paladium",
+    "lat": 21.2658055,
+    "lon": -86.8182981
+  },
+  {
+    "name": "Blanca Arena",
+    "lat": 20.1948724,
+    "lon": -87.4681025
+  },
+  {
+    "name": "TRS Coral Hotel",
+    "lat": 21.2655598,
+    "lon": -86.8163363
+  },
+  {
+    "name": "Amena Tulum",
+    "lat": 20.1949751,
+    "lon": -87.4673955
+  },
+  {
+    "name": "Amena Tulum",
+    "lat": 20.1949427,
+    "lon": -87.4675074
+  },
+  {
+    "name": "Itza Hotel Akumal",
+    "lat": 20.4008397,
+    "lon": -87.3210607
+  },
+  {
+    "name": "Las Boyas",
+    "lat": 19.8024875,
+    "lon": -87.4790627
+  },
+  {
+    "name": "App Tulum",
+    "lat": 20.1998355,
+    "lon": -87.4563625
+  },
+  {
+    "name": "Zama Garden",
+    "lat": 20.1998442,
+    "lon": -87.4561917
+  },
+  {
+    "name": "Casa Joy",
+    "lat": 20.199467,
+    "lon": -87.4566646
+  },
+  {
+    "name": "Casa Kaan",
+    "lat": 20.1996406,
+    "lon": -87.4567835
+  },
+  {
+    "name": "Real Zama",
+    "lat": 20.1997542,
+    "lon": -87.4566959
+  },
+  {
+    "name": "Casa Wahh",
+    "lat": 20.2002023,
+    "lon": -87.4530195
+  },
+  {
+    "name": "Luz de Luna",
+    "lat": 20.200134,
+    "lon": -87.4527431
+  },
+  {
+    "name": "Mi casa Tulum",
+    "lat": 20.2044754,
+    "lon": -87.5053075
+  },
+  {
+    "name": "SACBE Tulum Hotel Boutique",
+    "lat": 20.2106114,
+    "lon": -87.4601483
+  },
+  {
+    "name": "Náay Tulum Curamoria Collection",
+    "lat": 20.1986838,
+    "lon": -87.4620378
+  },
+  {
+    "name": "Hotel Kukulcan",
+    "lat": 20.211497,
+    "lon": -87.4612089
+  },
+  {
+    "name": "Hotel Addy",
+    "lat": 20.2130741,
+    "lon": -87.4589299
+  },
+  {
+    "name": "Hotel Ruta del Sol",
+    "lat": 20.2105296,
+    "lon": -87.4659066
+  },
+  {
+    "name": "Aquamarina 1",
+    "lat": 21.0323841,
+    "lon": -86.7815385
+  },
+  {
+    "name": "Aquamarina 2",
+    "lat": 21.0321624,
+    "lon": -86.7834243
+  },
+  {
+    "name": "Aquamarina Reception",
+    "lat": 21.0324592,
+    "lon": -86.7826166
+  },
+  {
+    "name": "Grand Oasis Palm",
+    "lat": 21.1437364,
+    "lon": -86.7858711
+  },
+  {
+    "name": "Royal Resort The Royal Cancun",
+    "lat": 21.1438939,
+    "lon": -86.7839606
+  },
+  {
+    "name": "Holiday Inn",
+    "lat": 19.3679743,
+    "lon": -99.1625043
+  },
+  {
+    "name": "Aloft",
+    "lat": 21.1352923,
+    "lon": -86.7466
+  },
+  {
+    "name": "Hotel Riu Latino",
+    "lat": 21.2759352,
+    "lon": -86.8179463
+  },
+  {
+    "name": "Krystal Grand Suites Insurgentes",
+    "lat": 19.3928776,
+    "lon": -99.1722644
+  },
+  {
+    "name": "Krystal Urban Cancún & Beach Club",
+    "lat": 21.1502586,
+    "lon": -86.8197896
+  },
+  {
+    "name": "POSADA lamar",
+    "lat": 20.1646359,
+    "lon": -87.4527405
+  },
+  {
+    "name": "Casa SIrena Hotel",
+    "lat": 21.2557245,
+    "lon": -86.7452229
+  },
+  {
+    "name": "Ixchel Beach Hotel",
+    "lat": 21.259026,
+    "lon": -86.7508703
+  },
+  {
+    "name": "Casa El Pio Hotel",
+    "lat": 21.2561594,
+    "lon": -86.7452202
+  },
+  {
+    "name": "Dreams Vista Cancún Golf & Spa Resort",
+    "lat": 21.1772558,
+    "lon": -86.8074941
+  },
+  {
+    "name": "Hilton Cancun, an All-Inclusive Resort",
+    "lat": 20.9532414,
+    "lon": -86.8363821
+  },
+  {
+    "name": "Waldorf Astoria Cancun",
+    "lat": 20.9510697,
+    "lon": -86.8365678
+  },
+  {
+    "name": "Cancun International Suites",
+    "lat": 21.1606085,
+    "lon": -86.8281616
+  },
+  {
+    "name": "Breathless Riviera Cancun Resort",
+    "lat": 20.901708,
+    "lon": -86.8505112
+  },
+  {
+    "name": "Secrets Riviera Cancun Resort",
+    "lat": 20.9004919,
+    "lon": -86.8513679
+  },
+  {
+    "name": "City Express Plus by Marriott Cancún Aeropuerto Riviera",
+    "lat": 20.9875955,
+    "lon": -86.8622315
+  },
+  {
+    "name": "Avani Cancún Airport Hotel",
+    "lat": 20.9885601,
+    "lon": -86.8620439
+  },
+  {
+    "name": "La Zebra",
+    "lat": 20.1457221,
+    "lon": -87.4597269
+  },
+  {
+    "name": "Mezzanine",
+    "lat": 20.1973955,
+    "lon": -87.4372575
+  },
+  {
+    "name": "Hotel Muare",
+    "lat": 20.1985454,
+    "lon": -87.4684312
+  },
+  {
+    "name": "Diamante K",
+    "lat": 20.1956484,
+    "lon": -87.4383269
+  },
+  {
+    "name": "Hotel Maya Caribe",
+    "lat": 21.1411765,
+    "lon": -86.7710554
+  },
+  {
+    "name": "Hotel Imperial Laguna",
+    "lat": 21.1331985,
+    "lon": -86.7571606
+  },
+  {
+    "name": "Haven Riviera Cancún",
+    "lat": 20.9649272,
+    "lon": -86.8320868
+  },
+  {
+    "name": "Now Jade Resort",
+    "lat": 20.8295442,
+    "lon": -86.8955039
+  },
+  {
+    "name": "Posada Lobo In",
+    "lat": 20.2196134,
+    "lon": -87.4372941
+  },
+  {
+    "name": "Maya Tulum",
+    "lat": 20.1692538,
+    "lon": -87.4501794
+  },
+  {
+    "name": "Grand Oasis Tulum",
+    "lat": 20.3754941,
+    "lon": -87.3254303
+  },
+  {
+    "name": "Adonis Tulum",
+    "lat": 20.1869066,
+    "lon": -87.4433427
+  },
+  {
+    "name": "Ramada",
+    "lat": 21.162769,
+    "lon": -86.8291804
+  },
+  {
+    "name": "Hotel Xbalamque",
+    "lat": 21.1617486,
+    "lon": -86.8290417
+  },
+  {
+    "name": "Mia Reef",
+    "lat": 21.263061,
+    "lon": -86.7487013
+  },
+  {
+    "name": "la sirena",
+    "lat": 20.8647548,
+    "lon": -86.868647
+  },
+  {
+    "name": "Grand Park Royal Cancún Caribe",
+    "lat": 21.1231078,
+    "lon": -86.7541032
+  },
+  {
+    "name": "Ibis Cancun Centro",
+    "lat": 21.1436005,
+    "lon": -86.8250955
+  },
+  {
+    "name": "Pico Beach",
+    "lat": 20.1510406,
+    "lon": -87.4581331
+  },
+  {
+    "name": "Hotel Batab",
+    "lat": 21.1684379,
+    "lon": -86.8298827
+  },
+  {
+    "name": "Akumal Bay Beach & Wellness Resort",
+    "lat": 20.3932554,
+    "lon": -87.3183098
+  },
+  {
+    "name": "posada malik pex",
+    "lat": 20.2103774,
+    "lon": -87.4668894
+  },
+  {
+    "name": "Hotel Mango",
+    "lat": 20.2145926,
+    "lon": -87.4543052
+  },
+  {
+    "name": "Santa Fe",
+    "lat": 20.2078522,
+    "lon": -87.4311405
+  },
+  {
+    "name": "Buenos Días Guesthouse",
+    "lat": 20.8523708,
+    "lon": -86.900936
+  },
+  {
+    "name": "Hotel Novit",
+    "lat": 19.3960739,
+    "lon": -99.1720085
+  },
+  {
+    "name": "Temptation Resort Spa Cancun",
+    "lat": 21.1484808,
+    "lon": -86.7922146
+  },
+  {
+    "name": "Hotel Secreto",
+    "lat": 21.2604115,
+    "lon": -86.7480618
+  },
+  {
+    "name": "Hotel Privilege Aluxes",
+    "lat": 21.2578843,
+    "lon": -86.7505739
+  },
+  {
+    "name": "Nautibeach Condominium",
+    "lat": 21.2580768,
+    "lon": -86.7519022
+  },
+  {
+    "name": "Na Balam",
+    "lat": 21.2615242,
+    "lon": -86.7495704
+  },
+  {
+    "name": "Playa la Media Luna Hotel",
+    "lat": 21.2606585,
+    "lon": -86.7481063
+  },
+  {
+    "name": "El Milagro",
+    "lat": 21.2436359,
+    "lon": -86.7402206
+  },
+  {
+    "name": "Villas Marina Paraiso",
+    "lat": 21.2430839,
+    "lon": -86.739564
+  },
+  {
+    "name": "Hotel Villa Rolandi",
+    "lat": 21.2331497,
+    "lon": -86.7400254
+  },
+  {
+    "name": "Hotel Hacienda Cobá",
+    "lat": 20.5064554,
+    "lon": -87.7210548
+  },
+  {
+    "name": "Azulik",
+    "lat": 20.1789638,
+    "lon": -87.4454247
+  },
+  {
+    "name": "Zamas",
+    "lat": 20.1756211,
+    "lon": -87.4467041
+  },
+  {
+    "name": "El Pez",
+    "lat": 20.1711638,
+    "lon": -87.4490201
+  },
+  {
+    "name": "Marriott Courtyard Cancun Airport",
+    "lat": 21.0500846,
+    "lon": -86.8507659
+  },
+  {
+    "name": "Diamante K",
+    "lat": 20.1941288,
+    "lon": -87.4392992
+  },
+  {
+    "name": "La Mariposa",
+    "lat": 20.2077199,
+    "lon": -87.4700796
+  },
+  {
+    "name": "Posada Luna del Sur",
+    "lat": 20.2087569,
+    "lon": -87.4683094
+  },
+  {
+    "name": "Hotel Garage Esperanza",
+    "lat": 19.3999692,
+    "lon": -99.1518857
+  },
+  {
+    "name": "Hotel Reforma",
+    "lat": 19.4019788,
+    "lon": -99.1454074
+  },
+  {
+    "name": "Hotel Marites",
+    "lat": 20.2086353,
+    "lon": -87.4714231
+  },
+  {
+    "name": "Hyatt Zilara Cancun",
+    "lat": 21.1191472,
+    "lon": -86.7564783
+  },
+  {
+    "name": "Villa La Bella",
+    "lat": 21.2339602,
+    "lon": -86.7301426
+  },
+  {
+    "name": "Grand Residences by Royal Resorts",
+    "lat": 20.8276034,
+    "lon": -86.8976266
+  },
+  {
+    "name": "Hotel El Greco",
+    "lat": 19.3857362,
+    "lon": -99.1759184
+  },
+  {
+    "name": "Hotel Beverly",
+    "lat": 19.3870734,
+    "lon": -99.1756207
+  },
+  {
+    "name": "Amansala",
+    "lat": 20.2107341,
+    "lon": -87.4523764
+  },
+  {
+    "name": "El Punto",
+    "lat": 20.209906,
+    "lon": -87.4520764
+  },
+  {
+    "name": "Hotel Plaza Delta",
+    "lat": 19.4007013,
+    "lon": -99.1558706
+  },
+  {
+    "name": "Dos Ojos Lodge",
+    "lat": 20.3169291,
+    "lon": -87.3704899
+  },
+  {
+    "name": "Las Palmas",
+    "lat": 21.1660541,
+    "lon": -86.8284484
+  },
+  {
+    "name": "Mi Hotel",
+    "lat": 21.1655259,
+    "lon": -86.828793
+  },
+  {
+    "name": "Alux",
+    "lat": 21.1646317,
+    "lon": -86.8278624
+  },
+  {
+    "name": "Hard Rock Hotel Cancun",
+    "lat": 21.0894363,
+    "lon": -86.7699219
+  },
+  {
+    "name": "Akadia",
+    "lat": 20.2095715,
+    "lon": -87.4637329
+  },
+  {
+    "name": "Hotel Harabe",
+    "lat": 19.3887152,
+    "lon": -99.1366748
+  },
+  {
+    "name": "Hotel Alpes",
+    "lat": 19.3629035,
+    "lon": -99.1423827
+  },
+  {
+    "name": "Hotel Tlalpan",
+    "lat": 19.3808808,
+    "lon": -99.1403617
+  },
+  {
+    "name": "Holiday inn",
+    "lat": 19.3958016,
+    "lon": -99.1746693
+  },
+  {
+    "name": "Hostel Natura ",
+    "lat": 21.1298683,
+    "lon": -86.7497912
+  },
+  {
+    "name": "Hotel Colonial San Carlos",
+    "lat": 21.1674603,
+    "lon": -86.8271856
+  },
+  {
+    "name": "Condo Hotel Las Gaviotas",
+    "lat": 21.1268756,
+    "lon": -86.7651398
+  },
+  {
+    "name": "Hotel Green 16",
+    "lat": 21.1290915,
+    "lon": -86.7642249
+  },
+  {
+    "name": "Hotel Tankah",
+    "lat": 21.1635212,
+    "lon": -86.8344141
+  },
+  {
+    "name": "Maison Tulum",
+    "lat": 20.2122779,
+    "lon": -87.4640955
+  },
+  {
+    "name": "Hacienda Hotel",
+    "lat": 21.1624802,
+    "lon": -86.8301438
+  },
+  {
+    "name": "Cabanas La Luna",
+    "lat": 20.158335,
+    "lon": -87.4553919
+  },
+  {
+    "name": "Hotel Sueño Maya",
+    "lat": 21.2577219,
+    "lon": -86.7466905
+  },
+  {
+    "name": "Hotel Carmelina",
+    "lat": 21.2576182,
+    "lon": -86.7472316
+  },
+  {
+    "name": "GR Caribe Deluxe By Solaris",
+    "lat": 21.0482154,
+    "lon": -86.7827229
+  },
+  {
+    "name": "Ixitul hotel",
+    "lat": 20.924001,
+    "lon": -87.1229942
+  },
+  {
+    "name": "Esperanza Playa",
+    "lat": 20.2011704,
+    "lon": -87.4341175
+  },
+  {
+    "name": "Ahau Tulum",
+    "lat": 20.1520378,
+    "lon": -87.4575743
+  },
+  {
+    "name": "Trinchan",
+    "lat": 21.2590384,
+    "lon": -86.7482867
+  },
+  {
+    "name": "Club Med Cancun",
+    "lat": 21.0359149,
+    "lon": -86.7793395
+  },
+  {
+    "name": "Omni Cancun Hotel & Villas",
+    "lat": 21.0748861,
+    "lon": -86.775804
+  },
+  {
+    "name": "Rancho Sak-Ol",
+    "lat": 20.8400008,
+    "lon": -86.8832481
+  },
+  {
+    "name": "Cancun Bay Resort",
+    "lat": 21.149522,
+    "lon": -86.7932494
+  },
+  {
+    "name": "Hotel Princesa",
+    "lat": 19.3840815,
+    "lon": -99.1392464
+  },
+  {
+    "name": "VIP Loungue Casa Nueva",
+    "lat": 21.0899627,
+    "lon": -86.8519608
+  },
+  {
+    "name": "VIP Loungue Casa Grande",
+    "lat": 21.1020419,
+    "lon": -86.855845
+  },
+  {
+    "name": "Calypso Hotel",
+    "lat": 21.1439625,
+    "lon": -86.789998
+  },
+  {
+    "name": "Sotavento Yacht Club",
+    "lat": 21.1435698,
+    "lon": -86.7908777
+  },
+  {
+    "name": "Caracol Puerto",
+    "lat": 20.8496249,
+    "lon": -86.8761009
+  },
+  {
+    "name": "Parador Real",
+    "lat": 19.370125,
+    "lon": -99.1418547
+  },
+  {
+    "name": "Occidental Tucancún",
+    "lat": 21.1010827,
+    "lon": -86.7648205
+  },
+  {
+    "name": "Sakol K'aax",
+    "lat": 20.8680356,
+    "lon": -87.0461721
+  },
+  {
+    "name": "Hotel Las Palmas",
+    "lat": 21.2585932,
+    "lon": -86.7491382
+  },
+  {
+    "name": "Le Monde",
+    "lat": 21.162733,
+    "lon": -86.828945
+  },
+  {
+    "name": "Oleo Cancun Playa",
+    "lat": 21.0456333,
+    "lon": -86.7827814
+  },
+  {
+    "name": "JOY Tulum",
+    "lat": 20.2085743,
+    "lon": -87.4776734
+  },
+  {
+    "name": "WorldMark Isla Mujeres",
+    "lat": 21.2364055,
+    "lon": -86.7379783
+  },
+  {
+    "name": "Hotel Coco Hacienda",
+    "lat": 20.2078381,
+    "lon": -87.472774
+  },
+  {
+    "name": "Loto Tulum",
+    "lat": 20.2021921,
+    "lon": -87.4753955
+  },
+  {
+    "name": "hotel Carrillo's",
+    "lat": 21.1602077,
+    "lon": -86.8262965
+  },
+  {
+    "name": "Hotel OM",
+    "lat": 20.1433473,
+    "lon": -87.4602202
+  },
+  {
+    "name": "Riberia Maya",
+    "lat": 20.2105005,
+    "lon": -87.4655312
+  },
+  {
+    "name": "Hotel Maya",
+    "lat": 20.2103948,
+    "lon": -87.4658557
+  },
+  {
+    "name": "Cabanas sol maya",
+    "lat": 20.2090347,
+    "lon": -87.4690296
+  },
+  {
+    "name": "hotel villas mira sol",
+    "lat": 21.0646873,
+    "lon": -86.8530206
+  },
+  {
+    "name": "HOTEL CERESAS",
+    "lat": 21.0701542,
+    "lon": -86.8457427
+  },
+  {
+    "name": "Quinta Orquidea",
+    "lat": 20.849061,
+    "lon": -86.8764033
+  },
+  {
+    "name": "Gota De Sal",
+    "lat": 20.8504334,
+    "lon": -86.8747592
+  },
+  {
+    "name": "El Moro",
+    "lat": 20.8490398,
+    "lon": -86.8756928
+  },
+  {
+    "name": "Green Tulum",
+    "lat": 20.2067289,
+    "lon": -87.4749015
+  },
+  {
+    "name": "Cancun Clipper Club",
+    "lat": 21.1344859,
+    "lon": -86.7497372
+  },
+  {
+    "name": "Club Regina Cancun",
+    "lat": 21.0400888,
+    "lon": -86.7822001
+  },
+  {
+    "name": "Pavoreal bravo club",
+    "lat": 20.2593736,
+    "lon": -87.3966624
+  },
+  {
+    "name": "Villa Arrecifes",
+    "lat": 20.8551109,
+    "lon": -86.8722278
+  },
+  {
+    "name": "Papaya Playa Project",
+    "lat": 20.1826447,
+    "lon": -87.4447993
+  },
+  {
+    "name": "Hotel Isla Zamna",
+    "lat": 21.2560825,
+    "lon": -86.7475768
+  },
+  {
+    "name": "Hotel Jardin",
+    "lat": 21.1724302,
+    "lon": -86.8236036
+  },
+  {
+    "name": "Bliss Tulum",
+    "lat": 20.2117317,
+    "lon": -87.4565078
+  },
+  {
+    "name": "Casa Rosa",
+    "lat": 20.2112792,
+    "lon": -87.465508
+  },
+  {
+    "name": "the royal islander",
+    "lat": 21.0699058,
+    "lon": -86.7769643
+  },
+  {
+    "name": "Hotel Condesa",
+    "lat": 19.3867536,
+    "lon": -99.139417
+  },
+  {
+    "name": "Serenidad Shardon",
+    "lat": 19.7977423,
+    "lon": -87.4751577
+  },
+  {
+    "name": "Hotel Sun Carribean Dreams Hotel y Spa",
+    "lat": 20.2152409,
+    "lon": -87.4628432
+  },
+  {
+    "name": "Hotel Marcianito",
+    "lat": 21.2573595,
+    "lon": -86.7479734
+  },
+  {
+    "name": "Aluna by ahau collection",
+    "lat": 20.1997329,
+    "lon": -87.4540004
+  },
+  {
+    "name": "Hotel Uxmal",
+    "lat": 21.1668006,
+    "lon": -86.8325219
+  },
+  {
+    "name": "Piedra Escondia",
+    "lat": 20.1770239,
+    "lon": -87.4466391
+  },
+  {
+    "name": "Fiesta Inn Cancún Las Américas",
+    "lat": 21.1465682,
+    "lon": -86.8219114
+  },
+  {
+    "name": "Selina Hotel Cancun Lagoon Zona Hotelera",
+    "lat": 21.1341645,
+    "lon": -86.7494873
+  },
+  {
+    "name": "Kai hotel Beach club",
+    "lat": 20.2055714,
+    "lon": -87.4317753
+  },
+  {
+    "name": "Hostal bambú",
+    "lat": 21.1667674,
+    "lon": -86.8277629
+  },
+  {
+    "name": "Xcacel Dreams Jungle Suites & Spa",
+    "lat": 20.3489047,
+    "lon": -87.3681149
+  },
+  {
+    "name": "Del Sol Beachfront Condos and Hotel",
+    "lat": 20.4038755,
+    "lon": -87.3095985
+  },
+  {
+    "name": "Half Moon Bay Condos",
+    "lat": 20.4043303,
+    "lon": -87.309523
+  },
+  {
+    "name": "Condo Playa Blanca",
+    "lat": 20.4048458,
+    "lon": -87.3093982
+  },
+  {
+    "name": "Nikte Condos",
+    "lat": 20.4050667,
+    "lon": -87.3093351
+  },
+  {
+    "name": "Playa Caribe",
+    "lat": 20.4055157,
+    "lon": -87.3090994
+  },
+  {
+    "name": "Luna Azul Condos",
+    "lat": 20.4056674,
+    "lon": -87.3090516
+  },
+  {
+    "name": "Villas Flamingo",
+    "lat": 20.4061077,
+    "lon": -87.3086865
+  },
+  {
+    "name": "Hotel Que Onda",
+    "lat": 20.4085204,
+    "lon": -87.3053158
+  },
+  {
+    "name": "Casa Del Sol",
+    "lat": 20.4096601,
+    "lon": -87.3052258
+  },
+  {
+    "name": "Azul Riviera",
+    "lat": 20.4097298,
+    "lon": -87.3050736
+  },
+  {
+    "name": "Casa Delfin",
+    "lat": 20.4103152,
+    "lon": -87.3051285
+  },
+  {
+    "name": "Casa Bella",
+    "lat": 20.4100134,
+    "lon": -87.3040313
+  },
+  {
+    "name": "Villa Gauguin",
+    "lat": 20.4096037,
+    "lon": -87.3041176
+  },
+  {
+    "name": "GR Solaris Cancun",
+    "lat": 21.055082,
+    "lon": -86.781662
+  },
+  {
+    "name": "Holistka",
+    "lat": 20.2036004,
+    "lon": -87.4754336
+  },
+  {
+    "name": "Holistika",
+    "lat": 20.2005129,
+    "lon": -87.4818338
+  },
+  {
+    "name": "Hip Hotel Tulum",
+    "lat": 20.1427995,
+    "lon": -87.4604409
+  },
+  {
+    "name": "Nomads Hotel Hostel & Bar ",
+    "lat": 21.165349,
+    "lon": -86.8237728
+  },
+  {
+    "name": "GAMMA Cancun Centro",
+    "lat": 21.1611645,
+    "lon": -86.8250484
+  },
+  {
+    "name": "Villa Las Estrellas",
+    "lat": 20.1534496,
+    "lon": -87.4569716
+  },
+  {
+    "name": "Sueños Tulum",
+    "lat": 20.1417562,
+    "lon": -87.4606255
+  },
+  {
+    "name": "The Reef",
+    "lat": 20.4057367,
+    "lon": -87.3090309
+  },
+  {
+    "name": "iTour Mexico",
+    "lat": 20.214452,
+    "lon": -87.4536147
+  },
+  {
+    "name": "ArcoIris",
+    "lat": 20.2101669,
+    "lon": -87.4666085
+  },
+  {
+    "name": "Hotel Castillo",
+    "lat": 19.3589352,
+    "lon": -99.1432982
+  },
+  {
+    "name": "Yaan Welness Spa",
+    "lat": 20.137195,
+    "lon": -87.4635952
+  },
+  {
+    "name": "Hotel México",
+    "lat": 21.16548,
+    "lon": -86.8291183
+  },
+  {
+    "name": "Azteca",
+    "lat": 21.1756732,
+    "lon": -86.8234071
+  },
+  {
+    "name": "El Cielo Hotel Boutique",
+    "lat": 20.2133135,
+    "lon": -87.4557711
+  },
+  {
+    "name": "SLS Cancun Hotel & Residences",
+    "lat": 21.1669201,
+    "lon": -86.8041045
+  },
+  {
+    "name": "Hotel Rey",
+    "lat": 19.3996831,
+    "lon": -99.1696173
+  },
+  {
+    "name": "Zereno Tulum",
+    "lat": 20.2020208,
+    "lon": -87.4652501
+  },
+  {
+    "name": "Meteora Stay & Coffeehouse Tulum",
+    "lat": 20.2090695,
+    "lon": -87.4568681
+  },
+  {
+    "name": "Nomads hotel & beachclub",
+    "lat": 21.2161401,
+    "lon": -86.7252384
+  },
+  {
+    "name": "Casa Kosan",
+    "lat": 21.1664199,
+    "lon": -86.8274689
+  },
+  {
+    "name": "Liebe Hotel & Villas",
+    "lat": 19.3659886,
+    "lon": -99.1884936
+  },
+  {
+    "name": "Conrad Tulum Riviera Maya",
+    "lat": 20.3582784,
+    "lon": -87.3375665
+  },
+  {
+    "name": "Hilton Tulum Riviera Maya All-Inclusive Resort",
+    "lat": 20.3532087,
+    "lon": -87.3366009
+  },
+  {
+    "name": "Augusto K’aax",
+    "lat": 20.1917513,
+    "lon": -87.4703258
+  },
+  {
+    "name": "Casa Corazón",
+    "lat": 20.2843938,
+    "lon": -87.3788936
+  },
+  {
+    "name": "Esplendor by Wyndham Tulum Nook",
+    "lat": 20.1743718,
+    "lon": -87.4585485
+  },
+  {
+    "name": "Casa Palmera by B&G",
+    "lat": 21.0921561,
+    "lon": -86.7699738
+  },
+  {
+    "name": "Hotel María Rico",
+    "lat": 19.3669741,
+    "lon": -99.1711234
+  },
+  {
+    "name": "The Panoramic Tulum By Xperience Hotels",
+    "lat": 20.1985475,
+    "lon": -87.4753869
+  },
+  {
+    "name": "Hotel PANACEA TULUM",
+    "lat": 20.199374,
+    "lon": -87.4766105
+  },
+  {
+    "name": "SELVA MADRE",
+    "lat": 20.1988703,
+    "lon": -87.476769
+  },
+  {
+    "name": "Central Park",
+    "lat": 20.2000741,
+    "lon": -87.4702047
+  },
+  {
+    "name": "Dreams Tulum Resort & Spa",
+    "lat": 20.2533944,
+    "lon": -87.403124
+  },
+  {
+    "name": "Cenotes Casa Tortuga Tulum",
+    "lat": 20.2824026,
+    "lon": -87.3902633
+  },
+  {
+    "name": "Amana",
+    "lat": 20.2083628,
+    "lon": -87.4469435
+  },
+  {
+    "name": "Hotel Zendero",
+    "lat": 20.212184,
+    "lon": -87.4534635
+  },
+  {
+    "name": "Elements Tulum Boutique Hotel",
+    "lat": 20.2124748,
+    "lon": -87.4534793
+  },
+  {
+    "name": "Teetotum Hotel",
+    "lat": 20.2121154,
+    "lon": -87.4528779
+  },
+  {
+    "name": "Bruna Tulum",
+    "lat": 20.2112672,
+    "lon": -87.4527602
+  },
+  {
+    "name": "Casa Santiago",
+    "lat": 20.2027762,
+    "lon": -87.4750888
+  },
+  {
+    "name": "Casa allegria",
+    "lat": 20.202541,
+    "lon": -87.475183
+  },
+  {
+    "name": "Casa Namal",
+    "lat": 21.1846414,
+    "lon": -86.808335
+  },
+  {
+    "name": "Layla Guesthouse",
+    "lat": 20.8453775,
+    "lon": -86.878294
+  },
+  {
+    "name": "Secrets Tulum",
+    "lat": 20.1978666,
+    "lon": -87.4545334
+  },
+  {
+    "name": "Lumina at LOSANTOS in Tulum",
+    "lat": 20.1964581,
+    "lon": -87.4538632
+  },
+  {
+    "name": "alojamientos LOSANTOS in Tulum",
+    "lat": 20.1963475,
+    "lon": -87.4555091
+  },
+  {
+    "name": "Grand Slam Fly Fishing Lodge",
+    "lat": 19.8096131,
+    "lon": -87.4771954
+  },
+  {
+    "name": "Sol Caribe",
+    "lat": 19.8509944,
+    "lon": -87.4454277
+  },
+  {
+    "name": "Mukan Resort",
+    "lat": 19.8619097,
+    "lon": -87.4398173
+  },
+  {
+    "name": "Paramar Terra",
+    "lat": 20.2027742,
+    "lon": -87.4579505
+  },
+  {
+    "name": "Casa Ya'ab",
+    "lat": 20.2025356,
+    "lon": -87.4578858
+  },
+  {
+    "name": "Samiik",
+    "lat": 20.1902615,
+    "lon": -87.4739899
+  },
+  {
+    "name": "Hotel Xcape",
+    "lat": 20.2062766,
+    "lon": -87.470453
+  },
+  {
+    "name": "Hotel Econo Express",
+    "lat": 19.3810302,
+    "lon": -99.140277
+  },
+  {
+    "name": "Colorbox",
+    "lat": 20.3154629,
+    "lon": -87.3677048
+  },
+  {
+    "name": "Cielo y Selva",
+    "lat": 19.806832,
+    "lon": -87.4774837
+  },
+  {
+    "name": "The Yellow Capsule",
+    "lat": 21.1107236,
+    "lon": -86.8395793
+  },
+  {
+    "name": "Zama Village",
+    "lat": 20.1997075,
+    "lon": -87.4555918
+  },
+  {
+    "name": "Hilton Garden Inn",
+    "lat": 21.0405066,
+    "lon": -86.8702226
+  },
+  {
+    "name": "Hotel Riu Palace Kukulkan",
+    "lat": 21.106211,
+    "lon": -86.7634858
+  },
+  {
+    "name": "We Hotel",
+    "lat": 20.8497287,
+    "lon": -86.876063
+  },
+  {
+    "name": "Hive Cancún",
+    "lat": 21.0957143,
+    "lon": -86.8672383
+  },
+  {
+    "name": "Soberanis",
+    "lat": 21.157802,
+    "lon": -86.8264357
+  },
+  {
+    "name": "Hotel Central Station Tulum",
+    "lat": 20.210639,
+    "lon": -87.4651592
+  },
+  {
+    "name": "OYO",
+    "lat": 20.3566618,
+    "lon": -87.5812638
+  },
+  {
+    "name": "Ophelia Tulum Hotel",
+    "lat": 20.2054425,
+    "lon": -87.4561242
+  },
+  {
+    "name": "Mura Hotel Boutique",
+    "lat": 21.1212546,
+    "lon": -86.8438886
+  },
+  {
+    "name": "Hotel Castillo",
+    "lat": 19.359097,
+    "lon": -99.1430019
+  },
+  {
+    "name": "Fiesta Inn Insurgentes Sur",
+    "lat": 19.3645068,
+    "lon": -99.1829136
+  },
+  {
+    "name": "Hotel Luma",
+    "lat": 21.1604521,
+    "lon": -86.8258373
+  },
+  {
+    "name": "Ocean Drive Hotel Isla Mujeres",
+    "lat": 21.2582106,
+    "lon": -86.7475564
+  },
+  {
+    "name": "Villa Kiin",
+    "lat": 21.2616924,
+    "lon": -86.7492802
+  },
+  {
+    "name": "Selina Poc Na",
+    "lat": 21.2582535,
+    "lon": -86.7480445
+  },
+  {
+    "name": "Hotel Shibari Tulum",
+    "lat": 20.155118,
+    "lon": -87.4578128
+  },
+  {
+    "name": "1st Luxury Warehouse",
+    "lat": 21.0463713,
+    "lon": -86.8594725
+  },
+  {
+    "name": "The Yellow Nest",
+    "lat": 20.3228155,
+    "lon": -87.3931649
+  },
+  {
+    "name": "Prana Boutique Hotel",
+    "lat": 20.2104785,
+    "lon": -87.4532763
+  },
+  {
+    "name": "Hotel Grand Royal Lagoon",
+    "lat": 21.1339647,
+    "lon": -86.7571099
+  },
+  {
+    "name": "Hotel Villa Leo",
+    "lat": 21.1599488,
+    "lon": -86.8349732
+  },
+  {
+    "name": "Mex Hoteles Cancún",
+    "lat": 21.1627688,
+    "lon": -86.82466
+  },
+  {
+    "name": "Aldea Xaan Ha Tulum",
+    "lat": 20.2138239,
+    "lon": -87.4785774
+  },
+  {
+    "name": "Hotel D'Gomar",
+    "lat": 21.2554686,
+    "lon": -86.7462282
+  },
+  {
+    "name": "Sol Caribe Suites",
+    "lat": 21.2563314,
+    "lon": -86.7484738
+  },
+  {
+    "name": "mimosa tulum",
+    "lat": 20.2141128,
+    "lon": -87.4557514
+  },
+  {
+    "name": "Motto by Hilton Tulum",
+    "lat": 20.2035533,
+    "lon": -87.4503018
+  },
+  {
+    "name": "Mayafair Design Hotel",
+    "lat": 21.1378011,
+    "lon": -86.7510533
+  },
+  {
+    "name": "Hotel Kavia",
+    "lat": 21.1605376,
+    "lon": -86.8266376
+  },
+  {
+    "name": "Hotel Adhara",
+    "lat": 21.1683804,
+    "lon": -86.824171
+  },
+  {
+    "name": "Check In/Out",
+    "lat": 20.9393634,
+    "lon": -86.8390793
+  },
+  {
+    "name": "Hotel La Triguena",
+    "lat": 21.2572258,
+    "lon": -86.7458824
+  },
+  {
+    "name": "Izzzleep Hotel",
+    "lat": 19.3944574,
+    "lon": -99.1736254
+  },
+  {
+    "name": "SLS Playa Mujeres",
+    "lat": 21.2367236,
+    "lon": -86.802344
+  },
+  {
+    "name": "Mayakita Villas",
+    "lat": 21.2201683,
+    "lon": -86.7223912
+  },
+  {
+    "name": "Hotel Harare",
+    "lat": 19.388164,
+    "lon": -99.139266
+  },
+  {
+    "name": "Jade Reception",
+    "lat": 21.0332514,
+    "lon": -86.7791417
+  },
+  {
+    "name": "Reception",
+    "lat": 21.0357164,
+    "lon": -86.7784609
+  },
+  {
+    "name": "Glass 20.87",
+    "lat": 20.9645631,
+    "lon": -87.1211466
+  },
+  {
+    "name": "Kin Tulum Jungle Deluxe",
+    "lat": 20.2043672,
+    "lon": -87.4836147
+  },
+  {
+    "name": "Nomads Party Hostel",
+    "lat": 21.1599738,
+    "lon": -86.8265258
+  },
+  {
+    "name": "Selina Hostel Cancun",
+    "lat": 21.1631505,
+    "lon": -86.8262359
+  },
+  {
+    "name": "Tulipanes Cancun",
+    "lat": 21.0811596,
+    "lon": -86.8448611
+  },
+  {
+    "name": "Lula",
+    "lat": 20.1463126,
+    "lon": -87.459776
+  },
+  {
+    "name": "Yaanchaca",
+    "lat": 20.4249429,
+    "lon": -87.6482491
+  },
+  {
+    "name": "Jungla y Estrellas",
+    "lat": 20.4859815,
+    "lon": -87.7405108
+  },
+  {
+    "name": "Villa Palmeras",
+    "lat": 21.0726499,
+    "lon": -86.8549143
+  },
+  {
+    "name": "City Express Plus",
+    "lat": 19.3659475,
+    "lon": -99.1673318
+  },
+  {
+    "name": "Ku Kuk Glamping",
+    "lat": 20.3490458,
+    "lon": -87.3631255
+  },
+  {
+    "name": "Santuario Tulum",
+    "lat": 20.3491437,
+    "lon": -87.3631556
+  },
+  {
+    "name": "Los Arcos",
+    "lat": 20.2147064,
+    "lon": -87.457864
+  },
+  {
+    "name": "La Amada Residences Luxury",
+    "lat": 21.2400137,
+    "lon": -86.8027446
+  },
+  {
+    "name": "La Villa du Golf à Cancún",
+    "lat": 21.1315522,
+    "lon": -86.7590136
+  },
+  {
+    "name": "Rancho Los Jaguares",
+    "lat": 20.3107699,
+    "lon": -87.5348066
+  }
+]

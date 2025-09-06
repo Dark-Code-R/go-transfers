@@ -1,0 +1,94 @@
+.cta-section {
+  position: relative;
+  background-image: url("../assets/map.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 4rem 2rem;
+  color: #fff;
+  min-height: 450px;
+  display: flex;
+  align-items: center;
+}
+
+.cta-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  opacity: 0; /* Para animación */
+}
+
+.cta-content {
+  max-width: 500px;
+  z-index: 2;
+}
+
+.cta-content h2 {
+  font-size: 2.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  opacity: 0; /* Para animación */
+}
+
+.cta-content h2 span {
+  background: linear-gradient(90deg, #00becc, #a62595);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cta-content p {
+  font-size: 1.2rem;
+  margin-bottom: 1.8rem;
+  opacity: 0; /* Para animación */
+}
+
+.cta-btn {
+  background: #00becc;
+  color: #fff;
+  padding: 14px 36px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0, 190, 204, 0.4);
+  transition: transform 0.3s ease, background 0.3s ease;
+  opacity: 0; /* Para animación */
+}
+
+.cta-btn:hover {
+  background: #a62595;
+  transform: scale(1.08);
+}
+
+.cta-image img {
+  max-width: 600px;
+  width: 100%;
+  display: block;
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.6));
+  border-radius: 8px;
+  opacity: 0; /* Para animación */
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .cta-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cta-content h2 {
+    font-size: 2.4rem;
+  }
+
+  .cta-image img {
+    margin-top: 2rem;
+    max-width: 90%;
+  }
+}

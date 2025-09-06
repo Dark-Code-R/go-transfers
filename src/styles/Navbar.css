@@ -1,0 +1,231 @@
+/* ===== RESETEO GLOBAL ===== */
+body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background-color: #fff;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 0.8rem 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  will-change: transform, opacity;
+}
+
+.navbar.scrolled {
+  background-color: #f8f8f8;
+  padding: 0.6rem 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1200px;
+  position: relative;
+}
+
+.menu-toggle {
+  position: absolute;
+  left: 20px;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #373a3a;
+  transition: color 0.3s ease;
+}
+
+.menu-toggle:hover {
+  color: #00becc;
+}
+
+.navbar-center img {
+  height: 50px;
+}
+
+/* Línea degradada animada */
+.gradient-bar {
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #00becc, #a62595, #9e38a5);
+  background-size: 300% 300%;
+  animation: gradientMove 6s infinite alternate;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  position: fixed;
+  top: 0; left: 0;
+  width: 270px;
+  height: 100vh;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-right: 4px solid;
+  border-image: linear-gradient(180deg, #00becc, #a62595, #9e38a5) 1;
+  box-shadow: 2px 0 15px rgba(0,0,0,0.2);
+  padding: 2rem 1.5rem;
+  transform: translateX(-100%);
+  z-index: 1500;
+
+  display: none;             /* se muestra como flex desde JS */
+  flex-direction: column;    /* para empujar el footer abajo */
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(6px);
+  opacity: 0;
+  display: none;
+  z-index: 1400;
+}
+
+/* Botón cerrar */
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #373a3a;
+  position: absolute;
+  top: 20px; right: 20px;
+}
+
+/* Menú de la sidebar */
+.sidebar-menu {
+  list-style: none;
+  margin: 0;
+  padding: 72px 0 96px 0; /* top por close-btn, bottom por footer */
+  flex: 1;
+  overflow-y: auto;
+}
+
+.sidebar-menu li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 1.2rem 0;
+  font-size: 1.1rem;
+  color: #373a3a;
+  opacity: 1;
+  transform: translateX(0);
+  transition: color .25s ease, transform .2s ease;
+}
+
+.sidebar-menu li:hover {
+  color: #00becc;
+  transform: translateX(6px);
+}
+
+.sidebar-menu a {
+  text-decoration: none;
+  color: inherit;
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 10px;
+  transition: background .2s ease;
+}
+
+.sidebar-menu a:hover {
+  background: rgba(0,0,0,.04);
+}
+
+/* ===== FOOTER FIJO LOGIN ===== */
+.sidebar-footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem 0;
+  margin-bottom: 2rem; /* ⬅ Sube el botón */
+}
+
+
+.login-sticky {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.8rem 1.6rem;
+  background: linear-gradient(90deg, #a62595, #00becc);
+  color: white;
+  font-weight: 600;
+  border-radius: 12px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-sticky:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.login-sticky:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0,190,204,.35), 0 12px 30px rgba(0,190,204,.22);
+}
+
+/* Gradiente decorativo de la sidebar */
+.sidebar-gradient {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #a62595, #00becc);
+}
+
+/* ===== BOTONES FLOTANTES ===== */
+.floating-buttons {
+  position: fixed;
+  bottom: 20px; right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 2000;
+}
+
+.floating-btn {
+  width: 50px; height: 50px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff;
+  font-size: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.floating-btn:hover {
+  transform: scale(1.15);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.phone-btn { background: #00becc; }
+.whatsapp-btn { background: #25d366; }
+
+/* Animación Bounce (si la usas en otro lado) */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}

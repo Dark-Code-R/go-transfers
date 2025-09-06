@@ -1,0 +1,70 @@
+/* ===== SECCIÓN DE CONFIANZA ===== */
+.trust-section {
+  padding: 5rem 1rem;
+  background-color: #ffffff;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.trust-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.trust-header h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #373a3a;
+  margin-bottom: 3rem;
+}
+
+/* ===== GRID DE BENEFICIOS ===== */
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .trust-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .trust-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+.trust-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.trust-icon-circle {
+  background-color: #008fc5;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.trust-icon {
+  width: 32px;
+  height: 32px;
+  color: white;
+}
+
+.trust-text {
+  font-size: 0.95rem;
+  color: #373a3a;
+  font-weight: 500;
+  line-height: 1.4;
+}

@@ -1,0 +1,45 @@
+.partners-section {
+  background: #fff;
+  padding: 30px 0;
+  overflow: hidden;
+  width: 100%;
+}
+
+.partners-wrapper {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  width: 100%;
+}
+
+.partners-track {
+  display: flex;
+  width: calc(200%); /* Duplicamos para el scroll infinito */
+  animation: scroll 15s linear infinite;
+}
+
+.partner-logo {
+  flex: 0 0 auto;
+  margin: 0 40px;
+}
+
+.partner-logo img {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.partner-logo img:hover {
+  transform: scale(1.15);
+}
+
+/* Animación continua */
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}

@@ -1,0 +1,206 @@
+/* ====== Sección ====== */
+.destinations-section {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #ffffff;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ====== Título ====== */
+.destinations-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #00becc, #a62595);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+  display: inline-block;
+}
+.destinations-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  margin: 10px auto 0;
+  background: linear-gradient(90deg, #00becc, #a62595);
+  border-radius: 2px;
+}
+
+.destinations-subtitle {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 28px;
+  line-height: 1.8;
+}
+.highlight { color: #a62595; font-weight: bold; }
+
+/* ====== Carousel Wrapper ====== */
+.destinations-carousel {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 0 12px;
+}
+
+/* Fades laterales */
+.edge-fade {
+  pointer-events: none;
+  position: absolute;
+  top: 0; bottom: 0; width: 72px;
+  z-index: 3;
+}
+.edge-fade.left  { left: 0;  background: linear-gradient(90deg, #fff 40%, transparent); }
+.edge-fade.right { right: 0; background: linear-gradient(270deg, #fff 40%, transparent); }
+
+/* ====== Scroller (Horizontal con drag) ====== */
+.destinations-scroller {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(260px, 340px);
+  gap: 22px;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+
+  padding: 10px 8px 16px;
+  margin: 0 8px;
+
+  /* Drag UX */
+  cursor: grab;
+  touch-action: pan-x; /* Permite desplazamiento horizontal con el dedo */
+}
+.destinations-scroller.dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+.destinations-scroller.no-snap {
+  scroll-snap-type: none; /* desactiva snap mientras arrastras/inercia */
+}
+
+/* Ocultar/estilizar scrollbar */
+.destinations-scroller::-webkit-scrollbar { height: 10px; }
+.destinations-scroller::-webkit-scrollbar-track { background: transparent; }
+.destinations-scroller::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,.12);
+  border-radius: 10px;
+}
+@supports (scrollbar-color: auto) {
+  .destinations-scroller {
+    scrollbar-color: rgba(0,0,0,.22) transparent;
+    scrollbar-width: thin;
+  }
+}
+
+/* ====== Card ====== */
+.destination-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform .3s ease, box-shadow .3s ease;
+  text-align: center;
+
+  scroll-snap-align: start;
+  scroll-snap-stop: normal;
+}
+
+.destination-card:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0,190,204,0.22);
+}
+
+/* Media con aspect-ratio para evitar CLS */
+.destination-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+.destination-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-bottom: 4px solid #00becc;
+  display: block;
+  -webkit-user-drag: none;
+  user-select: none;
+  pointer-events: none; /* evita seleccionar al arrastrar */
+}
+.destination-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 60%, rgba(0,0,0,.25));
+  pointer-events: none;
+}
+
+.destination-title {
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: #373a3a;
+  padding: 14px 12px 16px;
+  transition: color .25s ease;
+}
+.destination-card:hover .destination-title { color: #00becc; }
+
+/* ====== Responsive ====== */
+@media (max-width: 1024px) {
+  .destinations-scroller { grid-auto-columns: minmax(240px, 320px); }
+}
+@media (max-width: 768px) {
+  .destinations-scroller { grid-auto-columns: 80vw; }
+  .edge-fade.left, .edge-fade.right { width: 52px; }
+}
+
+/* ====== Accesibilidad / Foco ====== */
+.destinations-scroller:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0,190,204,.32);
+  border-radius: 14px;
+}
+.destination-card:focus-within {
+  box-shadow: 0 0 0 3px rgba(0,190,204,.28);
+}
+
+/* ====== Reduce Motion ====== */
+@media (prefers-reduced-motion: reduce) {
+  .destination-card { transition: none !important; }
+}
+/* Desactiva efectos de hover y transiciones mientras arrastras */
+.destinations-scroller.dragging .destination-card,
+.destinations-scroller.dragging .destination-card * {
+  transition: none !important;
+}
+
+.destinations-scroller.dragging .destination-card:hover {
+  transform: none !important;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08) !important;
+}
+
+.destinations-scroller.dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+/* Mientras arrastras/inercia: sin snap ni smooth, para que no “tire” */
+.destinations-scroller.no-snap {
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+}
+
+/* Mejora el drag en móviles: prioridad al eje X */
+.destinations-scroller {
+  touch-action: pan-x;
+}
+
+/* Opcional: evita “seleccionar” títulos/imágenes durante drag */
+.destination-card,
+.destination-title {
+  -webkit-user-select: none;
+  user-select: none;
+}

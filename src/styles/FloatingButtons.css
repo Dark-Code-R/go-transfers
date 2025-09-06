@@ -1,0 +1,25 @@
+.phone-float-button {
+  position: fixed;
+  bottom: 5.5rem; /* justo arriba del botón de WhatsApp */
+  right: 1.2rem;
+  background-color: #00becc;
+  color: white;
+  padding: 0.75rem;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  z-index: 999;
+  display: none;
+  transition: transform 0.2s ease;
+}
+
+.phone-float-button:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .phone-float-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

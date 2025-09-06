@@ -1,0 +1,273 @@
+/* ================= Brand palette ================= */
+:root {
+  --dark: #373a3a; /* Negro apagado */
+  --pink: #a62595; /* Rosa Neón */
+  --pink-soft: #9e38a5; /* Rosa Neón más suave */
+  --turq: #00becc; /* Azul Turquesa */
+  --sky: #008fc5; /* Celeste Vivo */
+  --bg: #0e0f11;
+  --card: #14161a;
+  --muted: #9fb0b6;
+  --white: #fff;
+  --ring: rgba(0, 190, 204, .35); /* Anillo de enfoque con turquesa */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'League Spartan', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--white); /* Color de texto general blanco */
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(0, 190, 204, .18), transparent 60%),
+    radial-gradient(800px 400px at 100% 110%, rgba(166, 37, 149, .18), transparent 60%),
+    var(--bg); /* Fondo oscuro con gradientes */
+}
+
+/* ===== Layout principal ===== */
+.login-container {
+  position: relative;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: clamp(12px, 3vw, 32px);
+  overflow: hidden;
+}
+
+/* Canvas de fondo */
+.background-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: .6; /* Reducida la opacidad para mejor visibilidad del contenido */
+}
+
+/* Tarjeta */
+.login-card {
+  position: relative;
+  z-index: 1;
+  width: min(92vw, 440px);
+  padding: clamp(22px, 4vw, 30px);
+  border-radius: 20px;
+  background: rgba(25, 27, 31, 0.7); /* Fondo más oscuro y semitransparente */
+  backdrop-filter: saturate(120%) blur(10px);
+  -webkit-backdrop-filter: saturate(120%) blur(10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, .3);
+  animation: drop-in .35s ease-out both;
+}
+@keyframes drop-in {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Header */
+.login-header {
+  display: grid;
+  place-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.login-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--dark); /* Texto oscuro para el icono */
+  font-weight: 700;
+  font-size: 26px;
+  background: linear-gradient(135deg, var(--turq), var(--pink)); /* Gradiente de la marca */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+}
+.login-title {
+  margin: 8px 0 0;
+  font-size: clamp(1.35rem, 1.1rem + 1vw, 1.9rem);
+  font-weight: 800;
+  letter-spacing: .2px;
+  color: var(--white);
+}
+.login-subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: .95rem;
+}
+
+/* Formulario */
+.login-form {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+.login-input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #4a4d55; /* Borde oscuro para mejor contraste */
+  background: #1e2025;
+  color: var(--white);
+  font-size: 15px;
+  outline: none;
+  transition: border .2s, box-shadow .2s, background .2s, transform .05s;
+}
+.login-input::placeholder {
+  color: var(--muted);
+}
+.login-input:focus {
+  border-color: var(--turq);
+  box-shadow: 0 0 0 3px var(--ring);
+  background: #25272b;
+}
+.login-input:active {
+  transform: translateY(1px);
+}
+
+/* Botón principal */
+.login-button {
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 12px;
+  color: var(--dark);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(90deg, var(--turq), var(--sky));
+  transition: filter .2s, transform .05s, box-shadow .2s;
+  box-shadow: 0 8px 18px rgba(0, 190, 204, .25);
+}
+.login-button:hover {
+  filter: brightness(1.08);
+}
+.login-button:active {
+  transform: translateY(1px);
+}
+.login-button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+/* Footer / Sociales */
+.login-footer {
+  margin-top: 16px;
+  text-align: center;
+  color: var(--muted);
+}
+.login-social-buttons {
+  margin-top: 10px;
+  display: grid;
+  gap: 10px;
+}
+.login-social {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #4a4d55;
+  background: #1e2025;
+  color: var(--white);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s, box-shadow .2s, transform .05s;
+}
+.login-social:hover {
+  background: #25272b;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+}
+.login-social:active {
+  transform: translateY(1px);
+}
+
+/* Divider opcional */
+.divider {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0 6px;
+  color: var(--muted);
+  font-size: .9rem;
+}
+.divider::before, .divider::after {
+  content: "";
+  height: 1px;
+  background: #4a4d55;
+}
+
+/* Estados */
+.login-error {
+  color: #ef4444;
+  font-size: .92rem;
+  margin: 6px 0 2px;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 480px) {
+  .login-card {
+    border-radius: 16px;
+    padding: 20px;
+  }
+  .login-avatar {
+    width: 52px;
+    height: 52px;
+    font-size: 24px;
+  }
+}
+@media (max-width: 360px) {
+  .login-card {
+    width: 94vw;
+    padding: 18px;
+  }
+  .login-input, .login-button, .login-social {
+    padding: 11px 12px;
+  }
+}
+
+/* Accesibilidad: menos animación */
+@media (prefers-reduced-motion: reduce) {
+  .login-card, .background-canvas {
+    animation: none;
+  }
+}
+/* src/styles/Login.css */
+
+/* ... tus variables y estilos existentes ... */
+
+.go-back-btn {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  background: none;
+  border: none;
+  color: var(--white);
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  transition: background-color 0.2s ease;
+  z-index: 10;
+}
+
+.go-back-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}

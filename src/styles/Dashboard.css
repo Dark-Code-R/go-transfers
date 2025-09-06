@@ -1,0 +1,295 @@
+/* ===================== Tema / Variables ===================== */
+:root{
+  /* Paleta sobria/enterprise */
+  --bg:#0e1218;                /* fondo base */
+  --bg-elev:#141b26;           /* superficie tarjetas */
+  --bg-elev-2:#172132;         /* celdas de tabla */
+  --fg:#e6edf7;                /* texto principal */
+  --muted:#a4aec0;             /* texto tenue */
+
+  --indigo:#6366f1;            /* acento 1 */
+  --cyan:#06b6d4;              /* acento 2 */
+  --accent:#10b3c8;            /* acento ui */
+  --success:#22c55e; --warn:#f59e0b; --error:#ef4444;
+
+  --line:rgba(230,237,247,.14);
+  --line-soft:rgba(230,237,247,.09);
+
+  --shadow-1:0 10px 18px rgba(0,0,0,.25), 0 1px 0 rgba(255,255,255,.03) inset;
+  --shadow-2:0 18px 30px rgba(0,0,0,.35);
+
+  --ctrl-h:44px; --ctrl-r:10px; --ctrl-pad:12px;
+}
+
+/* ===================== Base ===================== */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 220px at -20% -10%, rgba(99,102,241,.08), transparent) no-repeat,
+    radial-gradient(900px 160px at 110% -10%, rgba(6,182,212,.07), transparent) no-repeat,
+    var(--bg);
+  color:var(--fg);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+.dash{max-width:1400px;margin:0 auto;padding:20px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace}
+
+/* ===================== Header / Tabs ===================== */
+.dash__head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.dash__head h1{margin:0;font-size:26px;font-weight:800;letter-spacing:.2px;color:var(--accent);text-shadow:0 0 6px rgba(16,179,200,.22)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;background:#1a2230;padding:6px;border-radius:12px;box-shadow:var(--shadow-1)}
+.tab{
+  display:flex;gap:6px;align-items:center;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.06);
+  background:transparent;color:var(--fg);opacity:.85;cursor:pointer;transition:transform .15s ease, background .2s ease, opacity .2s ease;
+}
+.tab:hover{opacity:1;background:rgba(255,255,255,.06)}
+.tab--active{opacity:1;background:linear-gradient(90deg,var(--indigo),var(--cyan));border:none;box-shadow:var(--shadow-1)}
+
+/* ===================== KPIs ===================== */
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
+.kcard{
+  background:var(--bg-elev);border:1px solid var(--line-soft);border-radius:14px;padding:12px 14px;box-shadow:var(--shadow-1);
+  position:relative;overflow:hidden;isolation:isolate;transition:transform .18s ease, box-shadow .18s ease;
+}
+.kcard::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(900px 120px at -10% -20%, rgba(255,255,255,.06), transparent);
+  mix-blend-mode:screen;
+}
+.kcard:hover{transform:translateY(-2px);box-shadow:var(--shadow-2)}
+.klabel{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.kvalue{font-size:26px;font-weight:800}
+
+/* ===================== Cards / Head ===================== */
+.card{
+  margin-top:12px;background:var(--bg-elev);border:1px solid var(--line-soft);
+  border-radius:16px;padding:16px;box-shadow:var(--shadow-1);animation:fadeUp .28s ease both;
+}
+.card__head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;position:relative;z-index:5}
+.card__head h2{margin:0;font-size:18px;font-weight:800}
+
+/* ===================== Filtros / Controles ===================== */
+.filters{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap;margin-left:auto}
+.card__head .filters .input{width:clamp(260px,32vw,520px);white-space:nowrap}
+
+/* Buscador “píldora” con icono */
+.input{position:relative;display:inline-block}
+.input.icon-left{
+  display:inline-flex; align-items:center; gap:8px;
+  height:var(--ctrl-h);
+  padding:0 14px 0 40px;             /* espacio para la lupa */
+  border-radius:9999px;
+  border:1px solid var(--line);
+  background:#121a24;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.04), 0 6px 18px rgba(0,0,0,.25);
+  transition:border-color .15s, box-shadow .15s, background .15s;
+}
+.input.icon-left:focus-within{
+  border-color:var(--accent);
+  box-shadow:0 0 0 3px rgba(16,179,200,.25), 0 10px 24px rgba(0,0,0,.35);
+  background:#0f1722;
+}
+.input__icon{
+  position:absolute;left:14px;top:50%;transform:translateY(-50%);
+  color:var(--muted);opacity:.85;pointer-events:none;display:inline-flex;
+}
+.input__icon svg{display:block}
+.input.icon-left input{
+  height:100%;width:100%;border:0;background:transparent;color:var(--fg);
+  font-size:14.5px;line-height:var(--ctrl-h);padding:0;outline:none;
+}
+.input.icon-left input::placeholder{color:color-mix(in oklab, var(--muted) 80%, #fff 0%);letter-spacing:.1px;opacity:.85}
+
+/* Controles (select/botón) misma altura del search */
+input,select{
+  height:var(--ctrl-h);padding:0 var(--ctrl-pad);border-radius:var(--ctrl-r);
+  border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--fg);
+  outline:0;transition:border-color .15s ease, background .15s ease, box-shadow .15s ease;
+}
+input:focus,select:focus{border-color:var(--accent);background:rgba(255,255,255,.06);box-shadow:0 0 0 3px rgba(16,179,200,.28)}
+.filters select,.filters .btn{height:var(--ctrl-h);display:inline-flex;align-items:center}
+
+/* Select: caret consistente */
+select{
+  -webkit-appearance:none; -moz-appearance:none; appearance:none;
+  background:
+    linear-gradient(transparent,transparent) padding-box,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 20 20'%3E%3Cpath fill='%23e6edf7' d='M5.5 7.5L10 12l4.5-4.5-1.4-1.4L10 9.2 6.9 6.1z'/%3E%3C/svg%3E")
+    no-repeat right 12px center / 14px 14px;
+  padding-right:40px;
+}
+select::-ms-expand{display:none}
+
+/* ===================== Tabla (estable en móvil) ===================== */
+.table-wrap{width:100%;overflow:auto;border-radius:12px;scrollbar-color:#435062 transparent}
+.table{
+  width:100%;border-collapse:separate;border-spacing:0 10px;
+  min-width:980px; table-layout:auto;
+  display:table !important;
+}
+.table thead{ display:table-header-group !important; }
+.table tbody{ display:table-row-group !important; }
+.table tr{ display:table-row !important; }
+.table th,.table td{ display:table-cell !important; }
+
+@media(max-width:1200px){ .table{min-width:780px} }
+@media(max-width:900px){  .table{min-width:640px} }
+
+.table thead th{
+  font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);
+  padding:10px 12px;border-bottom:1px solid var(--line);
+  background:#172033; position:sticky; top:0; z-index:2;
+}
+.table th,.table td{padding:12px;vertical-align:middle;border-bottom:1px dashed var(--line)}
+
+.table tbody tr{background:transparent;transition:transform .12s ease}
+.table tbody td{background:var(--bg-elev-2)}
+.table tbody tr:hover{transform:translateY(-1px)}
+.table tbody tr td:first-child{border-top-left-radius:12px;border-bottom-left-radius:12px}
+.table tbody tr td:last-child{border-top-right-radius:12px;border-bottom-right-radius:12px}
+
+.ellipsis{max-width:clamp(160px,24vw,280px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.table .empty{text-align:center;padding:18px;color:var(--muted)}
+
+/* Sticky 1ª / última col solo en desktop grande (evita solapes en móvil) */
+@media(min-width:1200px){
+  .table th:first-child,.table td:first-child{
+    position:sticky;left:0;z-index:3;background:#141c2a
+  }
+  .table th:last-child,.table td:last-child{
+    position:sticky;right:0;z-index:3;background:#141c2a
+  }
+}
+@media(max-width:1199px){
+  .table th:first-child,.table td:first-child,
+  .table th:last-child,.table td:last-child{position:static}
+}
+
+/* ===================== Badges ===================== */
+.badge{display:inline-block;padding:.28rem .7rem;border-radius:999px;font-size:.78rem;line-height:1;border:1px solid transparent;color:#fff}
+.badge-warn{background:rgba(245,158,11,.18);border-color:rgba(245,158,11,.40)}
+.badge-info{background:rgba(99,102,241,.20);border-color:rgba(99,102,241,.42)}
+.badge-primary{background:rgba(6,182,212,.20);border-color:rgba(6,182,212,.42)}
+.badge-accent{background:rgba(20,184,166,.20);border-color:rgba(20,184,166,.42)}
+.badge-success{background:rgba(34,197,94,.20);border-color:rgba(34,197,94,.45)}
+.badge-error{background:rgba(239,68,68,.22);border-color:rgba(239,68,68,.48)}
+
+/* ===================== Botones ===================== */
+.actions{display:flex;gap:6px;flex-wrap:wrap}
+.btn{
+  height:var(--ctrl-h);display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:0 12px;border-radius:10px;border:1px solid var(--line);
+  background:rgba(255,255,255,.05);color:var(--fg);cursor:pointer;
+  transition:transform .12s ease, background .15s ease, box-shadow .15s ease;
+}
+.btn:hover{background:rgba(255,255,255,.10);transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn:disabled{opacity:.55;cursor:not-allowed;filter:grayscale(.15)}
+.btn--primary{background:linear-gradient(90deg,var(--indigo),var(--cyan));border:none;box-shadow:var(--shadow-1)}
+.btn--danger{background:rgba(239,68,68,.18);border-color:rgba(239,68,68,.45)}
+.btn--wa{background:rgba(16,185,129,.18);border-color:rgba(16,185,129,.45)}
+.btn--mail{background:rgba(59,130,246,.18);border-color:rgba(59,130,246,.45)}
+.btn--ghost{background:transparent;border:1px dashed var(--line)}
+
+/* ===================== Avatares / Utilidades ===================== */
+.user-cell{display:flex;align-items:center;gap:10px;min-width:0}
+.avatar{
+  width:38px;height:38px;flex:0 0 38px;
+  background:#2a3548;border-radius:50%;
+  display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;letter-spacing:.5px;
+}
+
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.mt8{margin-top:8px}.mt16{margin-top:16px}.mt24{margin-top:24px}
+
+/* ===================== Ride details (modal) ===================== */
+.ride-details .rd-grid{display:grid;gap:8px;grid-template-columns:1fr 1fr}
+.ride-details .rd-span{grid-column:1 / -1}
+.ride-details .rd-label{opacity:.85}
+.ride-details .rd-value{display:inline-block;margin-left:.25rem}
+
+/* ===================== Settings (Vehicles / Zones) ===================== */
+.settings-vehicles{display:grid;gap:10px;margin-top:12px}
+.sv-header,.sv-row{display:grid;grid-template-columns:1fr 140px 150px;gap:8px;align-items:center}
+.sv-header{
+  color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.05em;opacity:.9;
+  padding:6px 0;border-bottom:1px dashed var(--line);margin-bottom:4px
+}
+.sv-row input{width:100%;height:var(--ctrl-h)}
+.zones-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:10px}
+.zone-item{display:grid;grid-template-columns:1fr 110px;gap:8px;align-items:center}
+.zone-item input{height:var(--ctrl-h)} .zone-item .btn{height:var(--ctrl-h)}
+
+/* ===================== Search highlight ===================== */
+mark.search-hit{
+  background:linear-gradient(90deg,#7b5cf5,#06b6d4);
+  color:#0b1020; padding:0 .2em; border-radius:4px;
+}
+
+/* ===================== Animaciones ===================== */
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.table tr.row-new{animation:pulseRow .9s ease-out 1}
+@keyframes pulseRow{0%{box-shadow:0 0 0 0 rgba(6,182,212,.0)}70%{box-shadow:0 0 0 8px rgba(6,182,212,.12)}100%{box-shadow:0 0 0 0 rgba(6,182,212,.0)}}
+
+/* ===================== Responsive ===================== */
+@media(max-width:1080px){
+  .kpi{grid-template-columns:1fr}
+  .card__head .filters{width:100%}
+  .ellipsis{max-width:clamp(120px,30vw,220px)}
+}
+@media (max-width:720px){
+  .card__head .filters .input{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important;}
+}
+/* ===================== Filtros / Controles ===================== */
+
+/* ... (tus otras reglas como .filters se mantienen igual) ... */
+
+/* Controles (input, select, botón) con la misma altura */
+input,
+select {
+  height: var(--ctrl-h);
+  padding: 0 var(--ctrl-pad);
+  border-radius: var(--ctrl-r);
+  border: 1px solid var(--line);
+  
+  /* CORREGIDO: Fondo gris/azulado oscuro para que combine */
+  background-color: #141b26; /* Usamos --bg-elev para consistencia */
+  
+  color: var(--fg);
+  outline: 0;
+  transition: border-color .15s ease, background .15s ease, box-shadow .15s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--accent);
+  background: #172132; /* Usamos --bg-elev-2 */
+  box-shadow: 0 0 0 3px rgba(16,179,200,.28)
+}
+
+.filters select,
+.filters .btn {
+  height: var(--ctrl-h);
+  display: inline-flex;
+  align-items: center
+}
+
+/* Select: Ocultamos la flecha nativa y ponemos la nuestra */
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  
+  /* La flecha personalizada se pone sobre el fondo que ya definimos arriba */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 20 20'%3E%3Cpath fill='%23a4aec0' d='M5.5 7.5L10 12l4.5-4.5-1.4-1.4L10 9.2 6.9 6.1z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 14px 14px;
+  padding-right: 40px;
+}
